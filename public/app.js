@@ -73,7 +73,7 @@ let saved=[], savedBooks=[], positions={}, lastBook=null;
 let searchResults=null, searchState='idle', searchTimer, searchAbort;
 let mode='library', filter='Alle Werke', query='', limit=12, selected=books[0], detailData=null, chunkIndex=0, chunks=[], chapter=1;
 let audio=new Audio(), playing=false, loading=false, generation=0, catalogStatus='loading';
-let voice=localStorage.getItem('ls-voice')||'JBFqnCBsd6RMkjVDRZzb';
+const voice='de-DE-Chirp3-HD-Enceladus';
 let databasePromise;
 function openKeyDatabase(){
  if(!databasePromise)databasePromise=new Promise((resolve,reject)=>{
@@ -295,18 +295,14 @@ function modal(title,body){
  $('close-modal').onclick=()=>$('modal').close();if(!$('modal').open)$('modal').showModal();
 }
 async function settings(){
- modal('Vorlese-Einstellungen',`<p>ElevenLabs ist serverseitig konfiguriert. Die Sprachausgabe kann Kosten verursachen.</p>
- <label class="field">Stimmen-ID<input id="voice-id" value="${esc(voice)}" autocomplete="off"></label>
- <div class="settings-tools"><button class="secondary" id="check-key">Verbindung testen</button><button class="secondary" id="voices">Verfügbare Stimmen laden</button></div><div id="key-check-result" role="status" aria-live="polite"></div><div id="voice-list"></div>
- <p>Vorhandene Audioabschnitte werden für dieselbe Stimme lokal wiederverwendet.</p>
- <div class="settings-tools"><button class="secondary" id="clear-audio-cache">Audiocache leeren</button></div><div id="audio-cache-status" role="status"></div>
- <div id="settings-error" class="error-text" role="alert"></div><div class="modal-actions"><button class="listen-btn" id="apply-settings">Speichern</button></div>`);
+ modal('Vorlese-Einstellungen',`<p>Google Cloud Chirp 3 HD · Enceladus · Deutsch</p>
+ <p>Die Sprachausgabe kann Kosten verursachen. Audioabschnitte werden lokal wiederverwendet.</p>
+ <div class="settings-tools"><button class="secondary" id="check-key">Verbindung testen</button><button class="secondary" id="clear-audio-cache">Audiocache leeren</button></div>
+ <div id="key-check-result" role="status" aria-live="polite"></div><div id="audio-cache-status" role="status"></div>`);
  const cacheStatus=$('audio-cache-status');
  async function showCacheSize(){
-  try{
-   const stats=await audioCacheTransaction('stats');
-   cacheStatus.textContent=stats.count+' Abschnitte · '+(stats.bytes/1048576).toFixed(1)+' MB';
-  }catch{cacheStatus.textContent='Lokaler Audiocache nicht verfügbar.';}
+  try{const stats=await audioCacheTransaction('stats');cacheStatus.textContent=stats.count+' Abschnitte · '+(stats.bytes/1048576).toFixed(1)+' MB';}
+  catch{cacheStatus.textContent='Lokaler Audiocache nicht verfügbar.';}
  }
  showCacheSize();
  $('clear-audio-cache').onclick=async()=>{
@@ -317,22 +313,8 @@ async function settings(){
  $('check-key').onclick=async()=>{
   const result=$('key-check-result'),button=$('check-key');
   button.disabled=true;result.textContent='Verbindung wird geprüft …';
-  try{await api('/api/check-key');result.textContent='ElevenLabs hat den serverseitigen Schlüssel akzeptiert.';}
+  try{await api('/api/check-key');result.textContent='Google hat das Dienstkonto akzeptiert.';}
   catch(e){result.textContent=e.message;}finally{button.disabled=false;}
- };
- $('voices').onclick=async()=>{
-  try{
-   $('voices').disabled=true;
-   const d=await (await api('/api/voices')).json();
-   $('voice-list').innerHTML=`<label class="field">Stimme auswählen<select id="voice-select">${(d.voices||[]).map(v=>`<option value="${esc(v.voice_id)}" ${v.voice_id===voice?'selected':''}>${esc(v.name)}</option>`).join('')}</select></label>`;
-   $('voice-select').onchange=()=>$('voice-id').value=$('voice-select').value;
-   if(d.voices?.length)$('voice-id').value=$('voice-select').value;
-  }catch(e){$('settings-error').textContent=e.message;}finally{$('voices').disabled=false;}
- };
- $('apply-settings').onclick=()=>{
-  const v=$('voice-id').value.trim();
-  if(!/^[a-zA-Z0-9]{10,40}$/.test(v)){$('settings-error').textContent='Bitte eine gültige Stimmen-ID eingeben.';return;}
-  voice=v;localStorage.setItem('ls-voice',voice);$('modal').close();toast('Einstellungen gespeichert.');
  };
 }
 async function download(path){

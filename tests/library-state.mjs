@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 const app=readFileSync('public/app.js','utf8');
-const code=app.slice(app.indexOf("let voice="),app.indexOf("const filters="));
+const code=app.slice(app.indexOf("const voice="),app.indexOf("const filters="));
 const stores=new Map(),legacy=new Map([['ls-saved','["/authors/a/books/b/"]'],['ls-saved-books','[{"title":"B","author":"A","path":"/authors/a/books/b/"}]'],['ls-positions','{"/authors/a/books/b/":{"chapter":2,"index":3}}']]);
 const localStorage={getItem:k=>legacy.get(k)??null,setItem:(k,v)=>legacy.set(k,v),removeItem:k=>legacy.delete(k)};
 const db={createObjectStore(){},transaction(){

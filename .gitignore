@@ -11,3 +11,8 @@ secrets/
 dist/
 node_modules/
 *.log
+
+# Google service account credentials
+*service-account*.json
+*service_account*.json
+*-credentials.json

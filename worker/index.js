@@ -56,19 +56,29 @@ async function search(q){
  const found=groups.flatMap(m=>entries(m[2]));
  return {books:found.filter(x=>x.kind!=='author'),authors:found.filter(x=>x.kind==='author')};
 }
-async function elevenError(response){
- let code='';
+const GOOGLE_VOICE='de-DE-Chirp3-HD-Enceladus';
+let googleTokenCache;
+function jwtPart(value){return b64(encoder.encode(JSON.stringify(value)));}
+async function googleAccessToken(raw){
+ if(googleTokenCache?.identity===raw&&googleTokenCache.expires>Date.now()+60000)return googleTokenCache.token;
+ let account;
+ try{account=JSON.parse(raw);}catch{throw Error('Google-Dienstkonto ist ungültig konfiguriert.');}
+ if(account.type!=='service_account'||typeof account.client_email!=='string'||typeof account.private_key!=='string')
+  throw Error('Google-Dienstkonto ist ungültig konfiguriert.');
+ const now=Math.floor(Date.now()/1000);
+ const unsigned=jwtPart({alg:'RS256',typ:'JWT'})+'.'+jwtPart({iss:account.client_email,scope:'https://www.googleapis.com/auth/cloud-platform',aud:'https://oauth2.googleapis.com/token',iat:now,exp:now+3600});
+ let key;
  try{
-  const data=await response.json(),detail=data.detail;
-  const candidate=typeof detail==='object'&&detail?(detail.code||detail.status||detail.type):'';
-  if(typeof candidate==='string'&&/^[a-z][a-z0-9_]{0,79}$/.test(candidate))code=candidate;
- }catch{}
- const guidance=response.status===401?'Schlüssel ungültig, abgelaufen oder deaktiviert.'
-  :response.status===403?'Berechtigungen oder IP-Freigabe prüfen.'
-  :response.status===402?'Kontingent oder Abrechnung prüfen.'
-  :response.status===429?'Anfragelimit erreicht.'
-  :'Anfrage konnte nicht verarbeitet werden.';
- return json({error:'ElevenLabs HTTP '+response.status+(code?' ('+code+')':'')+'. '+guidance},502);
+  const der=Uint8Array.from(atob(account.private_key.replace(/-----[^-]+-----|\s/g,'')),c=>c.charCodeAt(0));
+  key=await crypto.subtle.importKey('pkcs8',der,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['sign']);
+ }catch{throw Error('Google-Dienstkonto ist ungültig konfiguriert.');}
+ const signature=b64(new Uint8Array(await crypto.subtle.sign('RSASSA-PKCS1-v1_5',key,encoder.encode(unsigned))));
+ const response=await fetch('https://oauth2.googleapis.com/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'urn:ietf:params:oauth:grant-type:jwt-bearer',assertion:unsigned+'.'+signature})});
+ if(!response.ok)throw Error('Google-Anmeldung fehlgeschlagen (HTTP '+response.status+').');
+ const data=await response.json();
+ if(typeof data.access_token!=='string'||!Number.isFinite(data.expires_in))throw Error('Google hat kein gültiges Zugriffstoken geliefert.');
+ googleTokenCache={identity:raw,token:data.access_token,expires:Date.now()+data.expires_in*1000};
+ return data.access_token;
 }
 const SESSION_COOKIE='__Host-lesestimme_session';
 const SESSION_SECONDS=8*60*60;
@@ -163,21 +173,28 @@ export default {
    }
    if(u.pathname==='/api/catalog'&&request.method==='GET')return json({books:CATALOG,status:'cached',pages:9});
    if(u.pathname==='/api/detail'&&request.method==='GET')return json(await detail(u.searchParams.get('path')||'',Number(u.searchParams.get('chapter')||1)));
-   if((u.pathname==='/api/check-key'&&request.method==='GET')||(u.pathname==='/api/voices'&&request.method==='GET')||(u.pathname==='/api/speech'&&request.method==='POST')){
-    const key=env?.ELEVENLABS_API_KEY;
-    if(typeof key!=='string'||!key.trim())return json({error:'ElevenLabs ist serverseitig noch nicht konfiguriert.'},503);
+   if((u.pathname==='/api/check-key'&&request.method==='GET')||(u.pathname==='/api/speech'&&request.method==='POST')){
+    const account=env?.GOOGLE_SERVICE_ACCOUNT_JSON;
+    if(typeof account!=='string'||!account.trim())return json({error:'Google Cloud ist serverseitig noch nicht konfiguriert.'},503);
     if(u.pathname==='/api/speech'&&(request.headers.get('Origin')!==u.origin||!request.headers.get('Content-Type')?.toLowerCase().startsWith('application/json')))
      return json({error:'Ungültiger Anfrageursprung oder Inhaltstyp.'},403);
-    let endpoint=u.pathname==='/api/check-key'?'models':'voices',body;
+    let text;
     if(u.pathname==='/api/speech'){
-     const d=await request.json();
-     if(!/^[a-zA-Z0-9]{10,40}$/.test(d.voice)||typeof d.text!=='string'||!d.text.length||d.text.length>3000)return json({error:'Ungültiger Text oder Stimme.'},400);
-     endpoint='text-to-speech/'+d.voice;body=JSON.stringify({text:d.text,model_id:'eleven_multilingual_v2'});
+     let data;try{data=await request.json();}catch{return json({error:'Ungültige Anfrage.'},400);}
+     text=data?.text;
+     if(typeof text!=='string'||!text.trim()||text.length>3000||encoder.encode(text).length>5000)return json({error:'Ungültiger Text.'},400);
     }
-    const r=await fetch('https://api.elevenlabs.io/v1/'+endpoint,{method:body?'POST':'GET',headers:{'xi-api-key':key,'Content-Type':'application/json'},body});
-    if(!r.ok)return await elevenError(r);
-    if(u.pathname==='/api/check-key')return json({ok:true});
-    return new Response(r.body,{headers:{'Content-Type':body?'audio/mpeg':'application/json','Cache-Control':'no-store'}});
+    const token=await googleAccessToken(account);
+    const headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'};
+    const project=JSON.parse(account).project_id;
+    if(typeof project==='string'&&project)headers['X-Goog-User-Project']=project;
+    if(!text)return json({ok:true});
+    const response=await fetch('https://texttospeech.googleapis.com/v1/text:synthesize',{method:'POST',headers,body:JSON.stringify({input:{text},voice:{languageCode:'de-DE',name:GOOGLE_VOICE},audioConfig:{audioEncoding:'MP3'}})});
+    if(!response.ok)return json({error:'Google Text-to-Speech HTTP '+response.status+'. Bitte API, Abrechnung und Berechtigungen prüfen.'},502);
+    const data=await response.json();
+    if(typeof data.audioContent!=='string'||!data.audioContent)return json({error:'Google hat keine Audiodaten geliefert.'},502);
+    const bytes=Uint8Array.from(atob(data.audioContent),c=>c.charCodeAt(0));
+    return new Response(bytes,{headers:{'Content-Type':'audio/mpeg','Cache-Control':'no-store'}});
    }
    if(u.pathname.startsWith('/api/'))return json({error:'Nicht gefunden.'},404);
    const asset=ASSETS[u.pathname];

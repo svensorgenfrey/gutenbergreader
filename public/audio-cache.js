@@ -31,7 +31,7 @@ async function audioCacheTransaction(action,key,value){
  });
 }
 async function audioCacheKey(voice,text){
- const data=new TextEncoder().encode(JSON.stringify(['eleven_multilingual_v2','mp3','v1',voice,text]));
+ const data=new TextEncoder().encode(JSON.stringify(['google_chirp3_hd','mp3','v1',voice,text]));
  const hash=await crypto.subtle.digest('SHA-256',data);
  return Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');
 }

@@ -7,7 +7,7 @@ Eine passwortgeschützte Hörbibliothek für projekt-gutenberg.org.
 ## Funktionen
 
 - Globale Suche nach Titeln und Autoren
-- Vorlesen mit ElevenLabs, Stimmenauswahl und EPUB-Download
+- Vorlesen mit Google Chirp 3 HD (Enceladus, Deutsch) und EPUB-Download
 - Hörliste und Wiedergabeposition in IndexedDB
 - Lokaler Audiocache zur Vermeidung wiederholter API-Kosten
 - Passwortschutz für Seiten und API-Routen
@@ -34,10 +34,12 @@ Der Build erzeugt einen Cloudflare-Worker unter `dist/server/index.js`. Die Test
 2. In Sites ein Projekt anlegen oder das bestehende Projekt öffnen. In `.openai/hosting.json` muss dessen `project_id` stehen. Die mitgelieferte ID gehört zur bestehenden Lesestimme-Site und muss für ein neues Projekt ersetzt werden.
 3. In der Sites-Konfiguration unter Umgebungsvariablen zwei **Secrets** hinterlegen:
    - `LESSTIMME_PASSWORD` – Passwort für die Anmeldung
-   - `ELEVENLABS_API_KEY` – ElevenLabs-API-Schlüssel mit Text-to-Speech-Zugriff
+   - `GOOGLE_SERVICE_ACCOUNT_JSON` – vollständiger JSON-Schlüssel eines Google-Cloud-Dienstkontos
 4. Den Quellcode über den Sites-Workflow synchronisieren, den Worker-Build zusammen mit `.openai/hosting.json` paketieren und die Version veröffentlichen. Nach Änderungen an Secrets erneut deployen.
 
-Der Worker liest beide Werte ausschließlich aus seiner Laufzeitumgebung. Fehlt das Passwort oder der API-Schlüssel, verweigert der jeweilige Dienst die Nutzung. Der Schlüssel wird nicht an den Browser ausgeliefert.
+Im Google-Cloud-Projekt die Cloud Text-to-Speech API aktivieren und die Abrechnung einrichten. Dem Dienstkonto bei Bedarf die Rolle „Service Usage Consumer“ (`roles/serviceusage.serviceUsageConsumer`) für das Abrechnungsprojekt geben. Den heruntergeladenen Dienstkontoschlüssel als einzeiligen JSON-Wert im Sites-Secret hinterlegen. Niemals den Schlüssel einchecken.
+
+Der Worker liest beide Werte ausschließlich aus seiner Laufzeitumgebung. Fehlt das Passwort oder das Google-Dienstkonto, verweigert der jeweilige Dienst die Nutzung. Der Schlüssel wird nicht an den Browser ausgeliefert.
 
 ## Geheimnisse
 
