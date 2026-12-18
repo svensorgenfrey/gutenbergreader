@@ -1,4 +1,4 @@
-# Gutenberg Reader · Lesestimme
+# Gutenberg Reader
 
 Eine passwortgeschützte Hörbibliothek für projekt-gutenberg.org.
 
