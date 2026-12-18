@@ -1,0 +1,13 @@
+# Secrets and local environment
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+secrets/
+
+# Build and dependencies
+dist/
+node_modules/
+*.log

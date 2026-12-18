@@ -1,0 +1,22 @@
+import {testEnv,loginCookie} from './auth-helper.mjs';
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const src='const CATALOG=[]; const ASSETS={};\n'+readFileSync('worker/index.js','utf8');
+const worker=(await import('data:text/javascript;base64,'+Buffer.from(src).toString('base64'))).default;
+const cookie=await loginCookie(worker);
+const env={...testEnv,ELEVENLABS_API_KEY:'server-test-secret'};
+let sent;
+globalThis.fetch=async (url,options)=>{
+ sent={url,options};
+ return Response.json({detail:{status:'invalid_api_key',message:'secret must not be forwarded'}},{status:401});
+};
+const req=()=>new Request('https://example.com/api/check-key',{headers:{'X-Eleven-Key':'test-secret',Cookie:cookie}});
+let r=await worker.fetch(req(),env),body=await r.json();
+assert.equal(sent.url,'https://api.elevenlabs.io/v1/models');
+assert.equal(sent.options.headers['xi-api-key'],'server-test-secret');
+assert.match(body.error,/401.*invalid_api_key/);
+assert(!JSON.stringify(body).includes('secret'));
+assert.equal((await worker.fetch(req(),testEnv)).status,503);
+globalThis.fetch=async()=>Response.json([]);
+r=await worker.fetch(req(),env);assert.equal((await r.json()).ok,true);
+console.log('Schlüsseldiagnose bestanden');

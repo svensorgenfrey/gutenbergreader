@@ -1,0 +1,16 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {testEnv,loginCookie} from './auth-helper.mjs';
+const src='const CATALOG=[]; const ASSETS={"/":{content:"private",type:"text/html"}};\n'+readFileSync('worker/index.js','utf8');
+const worker=(await import('data:text/javascript;base64,'+Buffer.from(src).toString('base64'))).default;
+const req=(path,options={})=>new Request('https://example.com'+path,options);
+assert.equal((await worker.fetch(req('/'),{})).status,503);
+assert.equal((await worker.fetch(req('/'),testEnv)).headers.get('Location'),'/login');
+assert.equal((await worker.fetch(req('/api/catalog'),testEnv)).status,401);
+assert.equal((await worker.fetch(req('/login',{method:'POST',body:new URLSearchParams({password:'test-only-password'})}),testEnv)).status,403);
+const cookie=await loginCookie(worker);
+assert.equal(await (await worker.fetch(req('/',{headers:{Cookie:cookie}}),testEnv)).text(),'private');
+assert.equal((await worker.fetch(req('/',{headers:{Cookie:cookie+'x'}}),testEnv)).status,303);
+const out=await worker.fetch(req('/logout',{method:'POST',headers:{Origin:'https://example.com',Cookie:cookie}}),testEnv);
+assert.match(out.headers.get('Set-Cookie'),/Max-Age=0/);
+console.log('Passwortschutz bestanden');

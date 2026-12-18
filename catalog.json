@@ -1,0 +1,5162 @@
+[
+  {
+    "title": "Die Verwandlung",
+    "author": "Franz Kafka",
+    "path": "/authors/franz-kafka/books/die-verwandlung/",
+    "genre": "Erzählungen"
+  },
+  {
+    "title": "Der Sandmann",
+    "author": "E.T.A. Hoffmann",
+    "path": "/authors/eta-hoffmann/books/eta-hoffmann-der-sandmann/",
+    "genre": "Erzählungen"
+  },
+  {
+    "title": "Effi Briest",
+    "author": "Theodor Fontane",
+    "path": "/authors/theodor-fontane/books/effi-briest/",
+    "genre": "Romane"
+  },
+  {
+    "title": "Der Schimmelreiter",
+    "author": "Theodor Storm",
+    "path": "/authors/theodor-storm/books/theodor-storm-der-schimmelreiter/",
+    "genre": "Erzählungen"
+  },
+  {
+    "title": "Der Tragödie zweiter Teil",
+    "author": "Johann Wolfgang von Goethe",
+    "path": "/authors/johann-wolfgang-von-goethe/books/der-tragoedie-zweiter-teil/",
+    "genre": "Drama"
+  },
+  {
+    "title": "Abdias",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/abdias/",
+    "genre": "Erzählungen"
+  },
+  {
+    "title": "Abel",
+    "author": "Jules Lermina",
+    "path": "/authors/jules-lermina/books/abel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abende auf dem Vorwerke bei Dikanjka und andere Erzählungen",
+    "author": "Nikolai Gogol",
+    "path": "/authors/nikolai-gogol/books/abende-auf-dem-vorwerke-bei-dikanjka-und-andere-erzaehlungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abendläuten",
+    "author": "Heinrich Hansjakob",
+    "path": "/authors/heinrich-hansjakob/books/abendlaeuten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer der Seele",
+    "author": "Kurt Martens",
+    "path": "/authors/kurt-martens/books/abenteuer-der-seele/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer der sieben Schwaben und des Spiegelschwaben",
+    "author": "Ludwig Aurbacher",
+    "path": "/authors/ludwig-aurbacher/books/abenteuer-der-sieben-schwaben-und-des-spiegelschwaben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer des Kapitän Hatteras - Erster Band",
+    "author": "Jules Verne",
+    "path": "/authors/jules-verne/books/abenteuer-des-kapitaen-hatteras-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer eines Grünen",
+    "author": "Robert Reitzel",
+    "path": "/authors/robert-reitzel/books/abenteuer-eines-gruenen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer in der Heimat",
+    "author": "Hermann Kurz",
+    "path": "/authors/hermann-kurz/books/abenteuer-in-der-heimat/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer in Doktor Kleinermachers Garten",
+    "author": "Herbert Paatz",
+    "path": "/authors/herbert-paatz/books/abenteuer-in-doktor-kleinermachers-garten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer in Sibirien",
+    "author": "Hermann Ottomar Friedrich Goedsche",
+    "path": "/authors/hermann-ottomar-friedrich-goedsche/books/abenteuer-in-sibirien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer in Tibet",
+    "author": "Sven Hedin",
+    "path": "/authors/sven-hedin/books/abenteuer-in-tibet/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuerliche Wanderung durch Peru",
+    "author": "Hans Reiser",
+    "path": "/authors/hans-reiser/books/abenteuerliche-wanderung-durch-peru/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer und Magie. Band I",
+    "author": "Karl Federn",
+    "path": "/authors/karl-federn/books/abenteuer-und-magie-band-i/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer und Magie. Band II",
+    "author": "Karl Federn",
+    "path": "/authors/karl-federn/books/abenteuer-und-magie-band-ii/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer und Schwänke",
+    "author": "Rudolf Baumbach",
+    "path": "/authors/rudolf-baumbach/books/abenteuer-und-schwaenke/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteuer von drei Russen und drei Engländern in Süd-Afrika",
+    "author": "Jules Verne",
+    "path": "/authors/jules-verne/books/abenteuer-von-drei-russen-und-drei-englaendern-in-sued-afrika/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abenteurer des Schienenstranges",
+    "author": "Jack London",
+    "path": "/authors/jack-london/books/abenteurer-des-schienenstranges/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aber die Liebe",
+    "author": "Richard Dehmel",
+    "path": "/authors/richard-dehmel/books/aber-die-liebe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aber Söfchen . . .!",
+    "author": "Rudolf Stratz",
+    "path": "/authors/rudolf-stratz/books/aber-soefchen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abhandlung über die Quelle der ewigen Wahrheiten",
+    "author": "Friedrich Wilhelm Joseph von Schelling",
+    "path": "/authors/friedrich-wilhelm-joseph-von-schelling/books/abhandlung-ueber-die-quelle-der-ewigen-wahrheiten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abraham a Sancta Clara: Fabeln",
+    "author": "Abraham a Sancta Clara",
+    "path": "/authors/abraham-a-sancta-clara/books/abraham-a-sancta-clara-fabeln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abraham a Sancta Clara: Fabeln und Parabeln",
+    "author": "Abraham a Sancta Clara",
+    "path": "/authors/abraham-a-sancta-clara/books/abraham-a-sancta-clara-fabeln-und-parabeln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abraham Lincoln",
+    "author": "Carl Schurz",
+    "path": "/authors/carl-schurz/books/abraham-lincoln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Absaloms Haar",
+    "author": "Bjørnstjerne Bjørnson",
+    "path": "/authors/bjrnstjerne-bjrnson/books/absaloms-haar/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Absalons Haar",
+    "author": "Bjørnstjerne Bjørnson",
+    "path": "/authors/bjrnstjerne-bjrnson/books/absalons-haar/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abschied",
+    "author": "Sigrid Undset",
+    "path": "/authors/sigrid-undset/books/abschied/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Abschweifung über produktive Arbeit",
+    "author": "Karl Marx",
+    "path": "/authors/karl-marx/books/abschweifung-ueber-produktive-arbeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Absurda Comica Oder Herr Peter Squentz",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/absurda-comica-oder-herr-peter-squentz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achilleis",
+    "author": "Johann Wolfgang von Goethe",
+    "path": "/authors/johann-wolfgang-von-goethe/books/achilleis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Der tolle Invalide auf dem Fort Ratonneau",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-der-tolle-invalide-auf-dem-fort-ratonneau/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Die Kronenwächter",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-die-kronenwaechter-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Die Kronenwächter",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-die-kronenwaechter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Die Majoratsherren",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-die-majoratsherren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Einzelne Gedichte",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-einzelne-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Gräfin Dolores",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-graefin-dolores/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Holländische Liebhabereien",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-hollaendische-liebhabereien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Hollin's Liebeleben",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-hollins-liebeleben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Isabella von Ägypten",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-isabella-von-aegypten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Mistris Lee",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-mistris-lee/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim: Owen Tudor",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-owen-tudor/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achim von Arnim und Clemens Brentano: Des Knaben Wunderhorn",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/achim-von-arnim-und-clemens-brentano-des-knaben-wunderhorn/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achtspännig. Erster Theil",
+    "author": "Josef Rank",
+    "path": "/authors/josef-rank/books/achtspaennig-erster-theil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achtspännig. Zweiter Theil",
+    "author": "Josef Rank",
+    "path": "/authors/josef-rank/books/achtspaennig-zweiter-theil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achtung, Detlev!",
+    "author": "Paul Enderling",
+    "path": "/authors/paul-enderling/books/achtung-detlev/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achtzehn Erzählungen",
+    "author": "Thomas Mann",
+    "path": "/authors/thomas-mann/books/achtzehn-erzaehlungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Achtzehnte Sammlung der Novellen",
+    "author": "Paul Heyse",
+    "path": "/authors/paul-heyse/books/achtzehnte-sammlung-der-novellen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter. Beiträge zu seiner Würdigung",
+    "author": "Richard von Schaukal",
+    "path": "/authors/richard-von-schaukal/books/adalbert-stifter-beitraege-zu-seiner-wuerdigung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Der Condor",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-der-condor/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Der Hagestolz",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-der-hagestolz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Der heilige Abend",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-der-heilige-abend/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Der Hochwald",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-der-hochwald/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Der Kuss von Sentze",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-der-kuss-von-sentze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Feldblumen",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-feldblumen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Mein Leben",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-mein-leben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert Stifter: Zwei Schwestern",
+    "author": "Adalbert Stifter",
+    "path": "/authors/adalbert-stifter/books/adalbert-stifter-zwei-schwestern/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adalbert von Hanstein: Das jüngste Deutschland",
+    "author": "(Ludwig) Adalbert von Hanstein",
+    "path": "/authors/ludwig-adalbert-von-hanstein/books/adalbert-von-hanstein-das-juengste-deutschland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Bede – Erster Band",
+    "author": "Mary Anne Evans",
+    "path": "/authors/mary-anne-evans/books/adam-bede-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Bede – Zweiter Band",
+    "author": "Mary Anne Evans",
+    "path": "/authors/mary-anne-evans/books/adam-bede-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Karrillon: Bauerngeselchtes",
+    "author": "Adam Karrillon",
+    "path": "/authors/adam-karrillon/books/adam-karrillon-bauerngeselchtes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Karrillon: Die Mühle zu Husterloh",
+    "author": "Adam Karrillon",
+    "path": "/authors/adam-karrillon/books/adam-karrillon-die-muehle-zu-husterloh/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Karrillon: Im Lande unserer Urenkel",
+    "author": "Adam Karrillon",
+    "path": "/authors/adam-karrillon/books/adam-karrillon-im-lande-unserer-urenkel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Karrillon: Sechs Schwaben und ein halber",
+    "author": "Adam Karrillon",
+    "path": "/authors/adam-karrillon/books/adam-karrillon-sechs-schwaben-und-ein-halber/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Krafft",
+    "author": "Otto Richter",
+    "path": "/authors/otto-richter/books/adam-krafft/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Oehlenschläger: Die Fischerstochter",
+    "author": "Adam Gottlob Oehlenschläger",
+    "path": "/authors/adam-gottlob-oehlenschlaeger/books/adam-oehlenschlaeger-die-fischerstochter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adam Smith",
+    "author": "Carl Jentsch",
+    "path": "/authors/carl-jentsch/books/adam-smith/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Addrich im Moos",
+    "author": "Heinrich Zschokke",
+    "path": "/authors/heinrich-zschokke/books/addrich-im-moos/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Addy der Rifleman",
+    "author": "Johannes Kaltenboeck",
+    "path": "/authors/johannes-kaltenboeck/books/addy-der-rifleman/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adelaide",
+    "author": "Johann Gottfried Seume",
+    "path": "/authors/johann-gottfried-seume/books/adelaide/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adelaide oder der Gegenzauber",
+    "author": "Catherine Cuthbertson",
+    "path": "/authors/catherine-cuthbertson/books/adelaide-oder-der-gegenzauber/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adelbert von Chamisso: Gedichte",
+    "author": "Adelbert von Chamisso",
+    "path": "/authors/adelbert-von-chamisso/books/adelbert-von-chamisso-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adele",
+    "author": "Fanny Lewald",
+    "path": "/authors/fanny-lewald/books/adele/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adele Schopenhauer: Haus-, Wald- und Feldmärchen",
+    "author": "(Luise) Adel(aid)e (Lavinia) Schopenhauer",
+    "path": "/authors/luise-adelaide-lavinia-schopenhauer/books/adele-schopenhauer-haus-wald-und-feldmaerchen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adeline oder die Abentheuer im Walde",
+    "author": "Ann Radcliffe",
+    "path": "/authors/ann-radcliffe/books/adeline-oder-die-abentheuer-im-walde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adieu",
+    "author": "Honoré de Balzac",
+    "path": "/authors/honore-de-balzac/books/adieu/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adlerflug",
+    "author": "Elisabeth Werner",
+    "path": "/authors/elisabeth-werner/books/adlerflug/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Ebert: Allgemeine Geschichte der Literatur des Mittelalters im Abendlande, Band 1",
+    "author": "(Georg Karl Wilhelm) Adolf Ebert",
+    "path": "/authors/georg-karl-wilhelm-adolf-ebert/books/adolf-ebert-allgemeine-geschichte-der-literatur-des-mittelalters-im-abendlande-band-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Ebert: Allgemeine Geschichte der Literatur des Mittelalters im Abendlande, Band 2",
+    "author": "(Georg Karl Wilhelm) Adolf Ebert",
+    "path": "/authors/georg-karl-wilhelm-adolf-ebert/books/adolf-ebert-allgemeine-geschichte-der-literatur-des-mittelalters-im-abendlande-band-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Ebert: Allgemeine Geschichte der Literatur des Mittelalters im Abendlande, Band 3",
+    "author": "(Georg Karl Wilhelm) Adolf Ebert",
+    "path": "/authors/georg-karl-wilhelm-adolf-ebert/books/adolf-ebert-allgemeine-geschichte-der-literatur-des-mittelalters-im-abendlande-band-3/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaser: Masaniello",
+    "author": "Adolf Glaser",
+    "path": "/authors/adolf-glaser/books/adolf-glaser-masaniello/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaser: Savonarola",
+    "author": "Adolf Glaser",
+    "path": "/authors/adolf-glaser/books/adolf-glaser-savonarola/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaser: Schlitzwang",
+    "author": "Adolf Glaser",
+    "path": "/authors/adolf-glaser/books/adolf-glaser-schlitzwang/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaser: Wulfhilde",
+    "author": "Adolf Glaser",
+    "path": "/authors/adolf-glaser/books/adolf-glaser-wulfhilde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaßbrenner: Komischer Volkskalender für 1849",
+    "author": "Adolf Glaßbrenner",
+    "path": "/authors/adolf-glassbrenner/books/adolf-glassbrenner-komischer-volkskalender-fuer-1849/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaßbrenner: Neuer Reineke Fuchs",
+    "author": "Adolf Glaßbrenner",
+    "path": "/authors/adolf-glassbrenner/books/adolf-glassbrenner-neuer-reineke-fuchs/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glaßbrenner: Skizzen und Gedichte",
+    "author": "Adolf Glaßbrenner",
+    "path": "/authors/adolf-glassbrenner/books/adolf-glassbrenner-skizzen-und-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Glassbrenner: Zwei Prosaskizzen",
+    "author": "Adolf Glaßbrenner",
+    "path": "/authors/adolf-glassbrenner/books/adolf-glassbrenner-zwei-prosaskizzen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Koelsch: Es ist sehr weit zum Paradies",
+    "author": "Adolf Koelsch",
+    "path": "/authors/adolf-koelsch/books/adolf-koelsch-es-ist-sehr-weit-zum-paradies/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Kußmaul: Jugenderinnerungen eines alten Arztes",
+    "author": "Adolf Kussmaul",
+    "path": "/authors/adolf-kussmaul/books/adolf-kussmaul-jugenderinnerungen-eines-alten-arztes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Der alte Bartl",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-der-alte-bartl/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Der jung Münch Ylsan",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-der-jung-muench-ylsan/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Der lateinische Bauer",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-der-lateinische-bauer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Die Brautnacht",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-die-brautnacht/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Die Franzosenbraut",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-die-franzosenbraut/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Ein Veteran",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-ein-veteran/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Frau Elsa",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-frau-elsa/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Herr Rochus",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-herr-rochus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Im Allbach",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-im-allbach/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: In der Wildnis",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-in-der-wildnis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Janos und Jonas",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-janos-und-jonas/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Rande des Krieges. Aufzeichnungen in der Ukraine",
+    "author": "Josef Leitgeb",
+    "path": "/authors/josef-leitgeb/books/am-rande-des-krieges-aufzeichnungen-in-der-ukraine/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Rio de la Plata",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/am-rio-de-la-plata/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Scheidewege",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/am-scheidewege/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am See und im Schnee",
+    "author": "Heinrich Seidel",
+    "path": "/authors/heinrich-seidel/books/am-see-und-im-schnee/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Stillen Ocean",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/am-stillen-ocean/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Stillen Ozean",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/am-stillen-ozean/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Tiberufer",
+    "author": "Paul Heyse",
+    "path": "/authors/paul-heyse/books/am-tiberufer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am toten See",
+    "author": "Robert Kohlrausch",
+    "path": "/authors/robert-kohlrausch/books/am-toten-see/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amtsbericht des Pfarrers zu Eichengrün",
+    "author": "Friedrich Rochlitz",
+    "path": "/authors/friedrich-rochlitz/books/amtsbericht-des-pfarrers-zu-eichengruen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Verlobungstage",
+    "author": "Auguste Groner",
+    "path": "/authors/auguste-groner/books/am-verlobungstage/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Wege",
+    "author": "Herman Bang",
+    "path": "/authors/herman-bang/books/am-wege/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amy Foster",
+    "author": "Joseph Conrad",
+    "path": "/authors/joseph-conrad/books/amy-foster/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Drittes Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-drittes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Erstes Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-erstes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Fünftes Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-fuenftes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Sechstes Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-sechstes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Siebentes Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-siebentes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Viertes Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-viertes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anabasis. Griechisch/Deutsch. Zweites Buch",
+    "author": "Xenophon",
+    "path": "/authors/xenophon/books/anabasis-griechischdeutsch-zweites-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anastasius Grün: Der Eremit auf der Sierra Morena",
+    "author": "Anton Alexander Graf von Auersperg",
+    "path": "/authors/anton-alexander-graf-von-auersperg/books/anastasius-gruen-der-eremit-auf-der-sierra-morena/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anastasius Grün: Gedichte",
+    "author": "Anton Alexander Graf von Auersperg",
+    "path": "/authors/anton-alexander-graf-von-auersperg/books/anastasius-gruen-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anastasius Grün: Robin Hood",
+    "author": "Anton Alexander Graf von Auersperg",
+    "path": "/authors/anton-alexander-graf-von-auersperg/books/anastasius-gruen-robin-hood/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anastasius Grün: Schutt",
+    "author": "Anton Alexander Graf von Auersperg",
+    "path": "/authors/anton-alexander-graf-von-auersperg/books/anastasius-gruen-schutt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anatewka",
+    "author": "A. S. Rabinowicz",
+    "path": "/authors/a-s-rabinowicz/books/anatewka/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anatol",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/anatol/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anatole France: Thais",
+    "author": "Anatole France",
+    "path": "/authors/anatole-france/books/anatole-france-thais/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An den Rand geschrieben",
+    "author": "Alfred Polgar",
+    "path": "/authors/alfred-polgar/books/an-den-rand-geschrieben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An den Ufern des Araxes",
+    "author": "Hans Fischer",
+    "path": "/authors/hans-fischer/books/an-den-ufern-des-araxes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An der Engelsbucht",
+    "author": "Konrad Telmann",
+    "path": "/authors/konrad-telmann/books/an-der-engelsbucht/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anderer Leute Kinder",
+    "author": "John Habberton",
+    "path": "/authors/john-habberton/books/anderer-leute-kinder/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An der Grenze",
+    "author": "Edmund Hoefer",
+    "path": "/authors/edmund-hoefer/books/an-der-grenze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An der Heilquelle",
+    "author": "Friedrich Spielhagen",
+    "path": "/authors/friedrich-spielhagen/books/an-der-heilquelle/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andersens Märchen",
+    "author": "Hans Christian Andersen",
+    "path": "/authors/hans-christian-andersen/books/andersens-maerchen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andersens Märchen. Ergänzungsband",
+    "author": "Hans Christian Andersen",
+    "path": "/authors/hans-christian-andersen/books/andersens-maerchen-ergaenzungsband/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An der weißen Grenze",
+    "author": "Jack London",
+    "path": "/authors/jack-london/books/an-der-weissen-grenze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An Deutschlands Jugend",
+    "author": "Walther Rathenau",
+    "path": "/authors/walther-rathenau/books/an-deutschlands-jugend/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andeutungen über Landschaftsgärtnerei",
+    "author": "Hermann von Pückler-Muskau",
+    "path": "/authors/hermann-von-pueckler-muskau/books/andeutungen-ueber-landschaftsgaertnerei/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An diesem Dienstag",
+    "author": "Wolfgang Borchert",
+    "path": "/authors/wolfgang-borchert/books/an-diesem-dienstag/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Gryphius: Carolus Stuardus",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/andreas-gryphius-carolus-stuardus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Gryphius: Catharina von Georgien",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/andreas-gryphius-catharina-von-georgien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Gryphius: Horribilicribrifax Teutsch",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/andreas-gryphius-horribilicribrifax-teutsch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Gryphius: Leo Armenius",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/andreas-gryphius-leo-armenius/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Gryphius: Papinian",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/andreas-gryphius-papinian/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Gryphius: Verlibtes Gespenste & Die gelibte Dornrose",
+    "author": "Andreas Gryphius",
+    "path": "/authors/andreas-gryphius/books/andreas-gryphius-verlibtes-gespenste-die-gelibte-dornrose/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Hofer. Teil I. Erzherzog Johann und seine Zeit",
+    "author": "Luise Mühlbach",
+    "path": "/authors/luise-muehlbach/books/andreas-hofer-teil-i-erzherzog-johann-und-seine-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Hofer. Teil II",
+    "author": "Luise Mühlbach",
+    "path": "/authors/luise-muehlbach/books/andreas-hofer-teil-ii/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Hofer. Teil III",
+    "author": "Luise Mühlbach",
+    "path": "/authors/luise-muehlbach/books/andreas-hofer-teil-iii/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Vöst",
+    "author": "Ludwig Thoma",
+    "path": "/authors/ludwig-thoma/books/andreas-voest-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andreas Vöst",
+    "author": "Ludwig Thoma",
+    "path": "/authors/ludwig-thoma/books/andreas-voest/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Andrew Brown – Der rote Spion",
+    "author": "Friedrich Joachim Pajeken",
+    "path": "/authors/friedrich-joachim-pajeken/books/andrew-brown-der-rote-spion/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An einsamen Küsten",
+    "author": "Magdalene Thoresen",
+    "path": "/authors/magdalene-thoresen/books/an-einsamen-kuesten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anekdoten",
+    "author": "Heinrich von Kleist",
+    "path": "/authors/heinrich-von-kleist/books/anekdoten-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anekdoten-Bearbeitungen",
+    "author": "Heinrich von Kleist",
+    "path": "/authors/heinrich-von-kleist/books/anekdoten-bearbeitungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anekdoten unbekannter Autoren",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren/books/anekdoten-unbekannter-autoren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anekdoten unbekannter Autoren",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren-2/books/anekdoten-unbekannter-autoren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anekdoten verschiedener Autoren",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/anekdoten-verschiedener-autoren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anfang und Ende",
+    "author": "Paul Heyse",
+    "path": "/authors/paul-heyse/books/anfang-und-ende/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Angela",
+    "author": "Friedrich Spielhagen",
+    "path": "/authors/friedrich-spielhagen/books/angela/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Angela Borgia",
+    "author": "Conrad Ferdinand Meyer",
+    "path": "/authors/conrad-ferdinand-meyer/books/angela-borgia/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Angelica",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/angelica/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An geöffneter Tür",
+    "author": "Clara Sudermann",
+    "path": "/authors/clara-sudermann/books/an-geoeffneter-tuer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ange Pitou. Band 1",
+    "author": "Alexandre Dumas der Ältere",
+    "path": "/authors/alexandre-dumas-der-aeltere/books/ange-pitou-band-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ange Pitou. Band 2",
+    "author": "Alexandre Dumas der Ältere",
+    "path": "/authors/alexandre-dumas-der-aeltere/books/ange-pitou-band-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ange Pitou. Band 3",
+    "author": "Alexandre Dumas der Ältere",
+    "path": "/authors/alexandre-dumas-der-aeltere/books/ange-pitou-band-3/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Angolesa",
+    "author": "Paul Eugen Sieg",
+    "path": "/authors/paul-eugen-sieg/books/angolesa/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Angst",
+    "author": "Walther Harich",
+    "path": "/authors/walther-harich/books/angst/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An heiligen Wassern",
+    "author": "Jacob Christoph Heer",
+    "path": "/authors/jacob-christoph-heer/books/an-heiligen-wassern/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "An Karoline",
+    "author": "(Friedrich) Wilhelm (Christian Karl Ferdinand) Freiherr von Humboldt",
+    "path": "/authors/friedrich-wilhelm-christian-karl-ferdinand-freiherr-von-humboldt/books/an-karoline/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anker geschlippt",
+    "author": "Friedrich von Dincklage-Campe",
+    "path": "/authors/friedrich-von-dincklage-campe/books/anker-geschlippt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anklagen gegen Deutschland",
+    "author": "Karl Federn",
+    "path": "/authors/karl-federn/books/anklagen-gegen-deutschland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anmerkungen übers Theater",
+    "author": "Jakob Michael Reinhold Lenz",
+    "path": "/authors/jakob-michael-reinhold-lenz/books/anmerkungen-uebers-theater/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anmerkungen zu Locke und Kant, sowie zu Nachkantischen Philosophen",
+    "author": "Arthur Schopenhauer",
+    "path": "/authors/arthur-schopenhauer/books/anmerkungen-zu-locke-und-kant-sowie-zu-nachkantischen-philosophen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anmerkungen zur Krankenpflege",
+    "author": "Florence Nightingale",
+    "path": "/authors/florence-nightingale/books/anmerkungen-zur-krankenpflege/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna",
+    "author": "Gerhart Hauptmann",
+    "path": "/authors/gerhart-hauptmann/books/anna/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna",
+    "author": "Ivan Olbracht",
+    "path": "/authors/ivan-olbracht/books/anna/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna",
+    "author": "Jane Austen",
+    "path": "/authors/jane-austen/books/anna/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Croissant-Rust: Arche Noah",
+    "author": "Anna Croissant-Rust",
+    "path": "/authors/anna-croissant-rust/books/anna-croissant-rust-arche-noah/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Croissant-Rust: Die Nann",
+    "author": "Anna Croissant-Rust",
+    "path": "/authors/anna-croissant-rust/books/anna-croissant-rust-die-nann/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Croissant-Rust: Kaleidoskop",
+    "author": "Anna Croissant-Rust",
+    "path": "/authors/anna-croissant-rust/books/anna-croissant-rust-kaleidoskop/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Croissant-Rust: Pimpernellche",
+    "author": "Anna Croissant-Rust",
+    "path": "/authors/anna-croissant-rust/books/anna-croissant-rust-pimpernellche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Croissant-Rust: Unkebunk",
+    "author": "Anna Croissant-Rust",
+    "path": "/authors/anna-croissant-rust/books/anna-croissant-rust-unkebunk/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Croissant-Rust: Winkelquartett",
+    "author": "Anna Croissant-Rust",
+    "path": "/authors/anna-croissant-rust/books/anna-croissant-rust-winkelquartett/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna das Mädchen aus Dalarne",
+    "author": "Selma Lagerlöf",
+    "path": "/authors/selma-lagerloef/books/anna-das-maedchen-aus-dalarne/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Karenina. Erster Band",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/anna-karenina-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Karenina. Zweiter Band",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/anna-karenina-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna-Mia",
+    "author": "Michael Georg Conrad",
+    "path": "/authors/michael-georg-conrad/books/anna-mia/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Schieber: Gesammelte Immergrün-Geschichten",
+    "author": "Anna Schieber",
+    "path": "/authors/anna-schieber/books/anna-schieber-gesammelte-immergruen-geschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Schieber: ... und hätte der Liebe nicht",
+    "author": "Anna Schieber",
+    "path": "/authors/anna-schieber/books/anna-schieber-und-haette-der-liebe-nicht/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annas Ehe",
+    "author": "Ida Boy-Ed",
+    "path": "/authors/ida-boy-ed/books/annas-ehe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna Steinhofer",
+    "author": "Margarete von Sydow",
+    "path": "/authors/margarete-von-sydow/books/anna-steinhofer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna von Geierstein. Erster Band",
+    "author": "Walter Scott",
+    "path": "/authors/walter-scott/books/anna-von-geierstein-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna von Geierstein, oder: Die Tochter des Nebels. Erster Band",
+    "author": "Walter Scott",
+    "path": "/authors/walter-scott/books/anna-von-geierstein-oder-die-tochter-des-nebels-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna von Geierstein, oder: Die Tochter des Nebels. Zweiter Band",
+    "author": "Walter Scott",
+    "path": "/authors/walter-scott/books/anna-von-geierstein-oder-die-tochter-des-nebels-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anna von Geierstein. Zweiter Band",
+    "author": "Walter Scott",
+    "path": "/authors/walter-scott/books/anna-von-geierstein-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annchen von Tharau und weitere Gedichte",
+    "author": "Johann Gottfried Herder",
+    "path": "/authors/johann-gottfried-herder/books/annchen-von-tharau-und-weitere-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annemarie Schwarzenbach: Bei diesem Regen",
+    "author": "Annemarie Schwarzenbach",
+    "path": "/authors/annemarie-schwarzenbach/books/annemarie-schwarzenbach-bei-diesem-regen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annemarie Schwarzenbach: Das glückliche Tal",
+    "author": "Annemarie Schwarzenbach",
+    "path": "/authors/annemarie-schwarzenbach/books/annemarie-schwarzenbach-das-glueckliche-tal/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annemarie Schwarzenbach: Freunde um Bernhard",
+    "author": "Annemarie Schwarzenbach",
+    "path": "/authors/annemarie-schwarzenbach/books/annemarie-schwarzenbach-freunde-um-bernhard/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annemarie Schwarzenbach: Lyrische Novelle",
+    "author": "Annemarie Schwarzenbach",
+    "path": "/authors/annemarie-schwarzenbach/books/annemarie-schwarzenbach-lyrische-novelle/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annemarie Schwarzenbach: Winter in Vorderasien",
+    "author": "Annemarie Schwarzenbach",
+    "path": "/authors/annemarie-schwarzenbach/books/annemarie-schwarzenbach-winter-in-vorderasien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerseelen-Büchlein",
+    "author": "Heinrich Hoffmann",
+    "path": "/authors/heinrich-hoffmann/books/allerseelen-buechlein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alles fließt",
+    "author": "Friedrich Spielhagen",
+    "path": "/authors/friedrich-spielhagen/books/alles-fliesst/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alles in Ordnung",
+    "author": "Jules Verne",
+    "path": "/authors/jules-verne/books/alles-in-ordnung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alles um Liebe",
+    "author": "Paul Bliß",
+    "path": "/authors/paul-bliss/books/alles-um-liebe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alle Tiergeschichten",
+    "author": "Manfred Kyber",
+    "path": "/authors/manfred-kyber/books/alle-tiergeschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alle Wetter",
+    "author": "Erich Mühsam",
+    "path": "/authors/erich-muehsam/books/alle-wetter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allzeit voran",
+    "author": "Friedrich Spielhagen",
+    "path": "/authors/friedrich-spielhagen/books/allzeit-voran/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Almaide oder Der Roman der Leidenschaft eines jungen Mädchens",
+    "author": "Francis Jammes",
+    "path": "/authors/francis-jammes/books/almaide-oder-der-roman-der-leidenschaft-eines-jungen-maedchens/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alme oder Ägyptische Märchen",
+    "author": "Christiane Benedikte Naubert",
+    "path": "/authors/christiane-benedikte-naubert/books/alme-oder-aegyptische-maerchen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alpenreisen",
+    "author": "Ludwig Steub",
+    "path": "/authors/ludwig-steub/books/alpenreisen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alpensagen",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/alpensagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alpentragödie",
+    "author": "Richard Voß",
+    "path": "/authors/richard-voss/books/alpentragoedie/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alphonse Daudet: Briefe aus meiner Mühle",
+    "author": "Alphonse Daudet",
+    "path": "/authors/alphonse-daudet/books/alphonse-daudet-briefe-aus-meiner-muehle/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alphonse Daudet: Die wunderbaren Abenteuer des Tartarin von Tarascon",
+    "author": "Alphonse Daudet",
+    "path": "/authors/alphonse-daudet/books/alphonse-daudet-die-wunderbaren-abenteuer-des-tartarin-von-tarascon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alphonse Daudet: Künstler-Ehen",
+    "author": "Alphonse Daudet",
+    "path": "/authors/alphonse-daudet/books/alphonse-daudet-kuenstler-ehen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alphonse Daudet: Numa Roumestan",
+    "author": "Alphonse Daudet",
+    "path": "/authors/alphonse-daudet/books/alphonse-daudet-numa-roumestan/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alraune",
+    "author": "Hanns Heinz Ewers",
+    "path": "/authors/hanns-heinz-ewers/books/alraune/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Al Rondo",
+    "author": "Hermann Sinsheimer",
+    "path": "/authors/hermann-sinsheimer/books/al-rondo/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als der Mond in Dorothees Zimmer schien",
+    "author": "Charlotte Niese",
+    "path": "/authors/charlotte-niese/books/als-der-mond-in-dorothees-zimmer-schien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Eskimo unter den Eskimos",
+    "author": "Heinrich W. Klutschak",
+    "path": "/authors/heinrich-w-klutschak/books/als-eskimo-unter-den-eskimos/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Kriegsfreiwilliger nach Frankreich 1815",
+    "author": "Willibald Alexis",
+    "path": "/authors/willibald-alexis/books/als-kriegsfreiwilliger-nach-frankreich-1815/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Mariner im Krieg",
+    "author": "Joachim Ringelnatz",
+    "path": "/authors/joachim-ringelnatz/books/als-mariner-im-krieg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Mutter klein war",
+    "author": "Ågot Gjems-Selmer",
+    "path": "/authors/got-gjems-selmer/books/als-mutter-klein-war/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Nürnberg freie Reichstadt war",
+    "author": "Hugo Barbeck",
+    "path": "/authors/hugo-barbeck/books/als-nuernberg-freie-reichstadt-war/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Also sprach Zarathustra – Ein Buch für Alle und Keinen",
+    "author": "Friedrich Wilhelm Nietzsche",
+    "path": "/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Österreich zerfiel … 1848",
+    "author": "Rudolf Hans Bartsch",
+    "path": "/authors/rudolf-hans-bartsch/books/als-oesterreich-zerfiel-1848/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Sherlock Holmes aus Lhassa kam",
+    "author": "Arthur Conan Doyle",
+    "path": "/authors/arthur-conan-doyle/books/als-sherlock-holmes-aus-lhassa-kam/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Als Vagabund in New York",
+    "author": "Oliver Madox Hueffer",
+    "path": "/authors/oliver-madox-hueffer/books/als-vagabund-in-new-york/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altaich",
+    "author": "Ludwig Thoma",
+    "path": "/authors/ludwig-thoma/books/altaich-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altaich",
+    "author": "Ludwig Thoma",
+    "path": "/authors/ludwig-thoma/books/altaich/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altbayrische Bilderbogen",
+    "author": "Heinrich Lautensack",
+    "path": "/authors/heinrich-lautensack/books/altbayrische-bilderbogen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alt-Besigheim in guten und bösen Tagen",
+    "author": "Friedrich Breining",
+    "path": "/authors/friedrich-breining/books/alt-besigheim-in-guten-und-boesen-tagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altchristliche Legenden",
+    "author": "Nikolai Semjonowitsch Ljesskow",
+    "path": "/authors/nikolai-semjonowitsch-ljesskow/books/altchristliche-legenden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsch. Dritter Band",
+    "author": "Joseph Eduard Konrad Bischoff",
+    "path": "/authors/joseph-eduard-konrad-bischoff/books/altdeutsch-dritter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsche Mären und Schwänke - Erster Band",
+    "author": "Paul Hansmann",
+    "path": "/authors/paul-hansmann/books/altdeutsche-maeren-und-schwaenke-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsche Novellen",
+    "author": "Leo Greiner",
+    "path": "/authors/leo-greiner/books/altdeutsche-novellen-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsche Novellen",
+    "author": "Leo Greiner",
+    "path": "/authors/leo-greiner/books/altdeutsche-novellen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsch. Erster Band",
+    "author": "Joseph Eduard Konrad Bischoff",
+    "path": "/authors/joseph-eduard-konrad-bischoff/books/altdeutsch-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsche und Altnordische Helden-Sagen",
+    "author": "Anton Edzardi",
+    "path": "/authors/anton-edzardi/books/altdeutsche-und-altnordische-helden-sagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altdeutsch. Zweiter Band",
+    "author": "Joseph Eduard Konrad Bischoff",
+    "path": "/authors/joseph-eduard-konrad-bischoff/books/altdeutsch-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte Briefe",
+    "author": "Gustaf af Geijerstam",
+    "path": "/authors/gustaf-af-geijerstam/books/alte-briefe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte Familien",
+    "author": "Marie Stahl",
+    "path": "/authors/marie-stahl/books/alte-familien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte Geschichten vom Rhein",
+    "author": "Hermann Cardauns",
+    "path": "/authors/hermann-cardauns/books/alte-geschichten-vom-rhein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte Kalendergeschichten",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/alte-kalendergeschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte Liebe und anderes",
+    "author": "Berta Behrens",
+    "path": "/authors/berta-behrens/books/alte-liebe-und-anderes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altenroda",
+    "author": "Paul Keller",
+    "path": "/authors/paul-keller/books/altenroda/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altes Herz geht auf die Reise",
+    "author": "Hans Fallada",
+    "path": "/authors/hans-fallada/books/altes-herz-geht-auf-die-reise/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte und neue Heimat",
+    "author": "Friedrich Strubberg",
+    "path": "/authors/friedrich-strubberg/books/alte-und-neue-heimat/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte und neue Welt",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/alte-und-neue-welt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alte Zeit und neue Zeit",
+    "author": "Therese Huber",
+    "path": "/authors/therese-huber/books/alte-zeit-und-neue-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alt-Frankfurt",
+    "author": "(Karl) Adolf Stoltze",
+    "path": "/authors/karl-adolf-stoltze/books/alt-frankfurt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alt-Heimatleute",
+    "author": "Ignaz Familler",
+    "path": "/authors/ignaz-familler/books/alt-heimatleute/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altisländische Volksballaden und andere Volksdichtungen nordischer Vorzeit",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren/books/altislaendische-volksballaden-und-andere-volksdichtungen-nordischer-vorzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altitalienische Liebesnovellen",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/altitalienische-liebesnovellen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altnordischer Sagenschatz in neun Büchern",
+    "author": "Ludwig Ettmüller",
+    "path": "/authors/ludwig-ettmueller/books/altnordischer-sagenschatz-in-neun-buechern/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alt-Prager Guckkasten",
+    "author": "Oskar Wiener",
+    "path": "/authors/oskar-wiener/books/alt-prager-guckkasten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Altweibersommer",
+    "author": "Marie von Ebner-Eschenbach",
+    "path": "/authors/marie-von-ebner-eschenbach/books/altweibersommer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alumnit",
+    "author": "Egon Hundeiker",
+    "path": "/authors/egon-hundeiker/books/alumnit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Abend",
+    "author": "Fedor Sommer",
+    "path": "/authors/fedor-sommer/books/am-abend/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Abgrund",
+    "author": "Natalie S. Lincoln",
+    "path": "/authors/natalie-s-lincoln/books/am-abgrund/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amalie Dietrich",
+    "author": "Charitas Bischoff",
+    "path": "/authors/charitas-bischoff/books/amalie-dietrich/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amalie Fürstin von Gallitzin",
+    "author": "Hanny Brentano",
+    "path": "/authors/hanny-brentano/books/amalie-fuerstin-von-gallitzin/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amanda und Eduard",
+    "author": "Sophie Friederike Brentano",
+    "path": "/authors/sophie-friederike-brentano/books/amanda-und-eduard/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amaranth",
+    "author": "Oscar von Redwitz",
+    "path": "/authors/oscar-von-redwitz/books/amaranth/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amaranth ein Harfenstein",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren/books/amaranth-ein-harfenstein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amaryllis",
+    "author": "Anna Schieber",
+    "path": "/authors/anna-schieber/books/amaryllis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amazonasfahrt",
+    "author": "Artur Heye",
+    "path": "/authors/artur-heye/books/amazonasfahrt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ameisen",
+    "author": "Hanns Heinz Ewers",
+    "path": "/authors/hanns-heinz-ewers/books/ameisen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ameisenbüchlein",
+    "author": "Christian Gotthilf Salzmann",
+    "path": "/authors/christian-gotthilf-salzmann/books/ameisenbuechlein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Ende der Welt",
+    "author": "Nataly von Eschstruth",
+    "path": "/authors/nataly-von-eschstruth/books/am-ende-der-welt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Ende der Welt",
+    "author": "Walther Kabel",
+    "path": "/authors/walther-kabel/books/am-ende-der-welt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Ende der Welt und andere Geschichten aus dem Böhmerwald",
+    "author": "Josef Gangl",
+    "path": "/authors/josef-gangl/books/am-ende-der-welt-und-andere-geschichten-aus-dem-boehmerwald/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amerigo. Die Geschichte eines historischen Irrtums",
+    "author": "Stefan Zweig",
+    "path": "/authors/stefan-zweig/books/amerigo-die-geschichte-eines-historischen-irrtums/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amerikanische Dichtungen",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/amerikanische-dichtungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amerika und Deutschland 1936-1945",
+    "author": "Franklin D. Roosevelt",
+    "path": "/authors/franklin-d-roosevelt/books/amerika-und-deutschland-1936-1945/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amerlans Mädchengeschichten",
+    "author": "Frieda Amerlan",
+    "path": "/authors/frieda-amerlan/books/amerlans-maedchengeschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Fuß des Berges",
+    "author": "Paul Enderling",
+    "path": "/authors/paul-enderling/books/am-fuss-des-berges/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Glück vorbei",
+    "author": "Clara Sudermann",
+    "path": "/authors/clara-sudermann/books/am-glueck-vorbei/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Glück vorbei",
+    "author": "Magda Trott",
+    "path": "/authors/magda-trott/books/am-glueck-vorbei/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am großen Strom",
+    "author": "Edgar Wallace",
+    "path": "/authors/edgar-wallace/books/am-grossen-strom/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Herdfeuer",
+    "author": "Carlot Gottfrid Reuling",
+    "path": "/authors/carlot-gottfrid-reuling/books/am-herdfeuer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Hofe August des Starken. Dritter Band",
+    "author": "Józef Ignacy Kraszewski",
+    "path": "/authors/jzef-ignacy-kraszewski/books/am-hofe-august-des-starken-dritter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Hofe August des Starken. Erster Band",
+    "author": "Józef Ignacy Kraszewski",
+    "path": "/authors/jzef-ignacy-kraszewski/books/am-hofe-august-des-starken-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Hofe August des Starken. Zweiter Band",
+    "author": "Józef Ignacy Kraszewski",
+    "path": "/authors/jzef-ignacy-kraszewski/books/am-hofe-august-des-starken-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Hof Herrn Karls",
+    "author": "Felix Dahn",
+    "path": "/authors/felix-dahn/books/am-hof-herrn-karls/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amiele",
+    "author": "Henri Beyle",
+    "path": "/authors/henri-beyle/books/amiele/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Jenseits",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/am-jenseits/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Kamin",
+    "author": "Friedrich Wilhelm Hackländer",
+    "path": "/authors/friedrich-wilhelm-hacklaender/books/am-kamin/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Kreuz",
+    "author": "Wilhelmine von Hillern",
+    "path": "/authors/wilhelmine-von-hillern/books/am-kreuz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am längsten Tag …",
+    "author": "Johannes Berbig",
+    "path": "/authors/johannes-berbig/books/am-laengsten-tag/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Malanger Fjord",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/am-malanger-fjord-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Malanger Fjord",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/am-malanger-fjord/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Meer",
+    "author": "(Johan) August Strindberg",
+    "path": "/authors/johan-august-strindberg/books/am-meer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amok",
+    "author": "Stefan Zweig",
+    "path": "/authors/stefan-zweig/books/amok/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amönenhof",
+    "author": "Eufemia von Adlersfeld-Ballestrem",
+    "path": "/authors/eufemia-von-adlersfeld-ballestrem/books/amoenenhof/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amoralische Fabeln",
+    "author": "Lisa Wenger",
+    "path": "/authors/lisa-wenger/books/amoralische-fabeln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amor und Psyche",
+    "author": "Robert Hamerling",
+    "path": "/authors/robert-hamerling/books/amor-und-psyche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amphitrite",
+    "author": "Vicente Blasco Ibañez",
+    "path": "/authors/vicente-blasco-ibanez/books/amphitrite/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Amphitryon",
+    "author": "Heinrich von Kleist",
+    "path": "/authors/heinrich-von-kleist/books/amphitryon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Am Rande des Abgrundes",
+    "author": "Lina von Berlepsch",
+    "path": "/authors/lina-von-berlepsch/books/am-rande-des-abgrundes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Pichler: Letzte Alpenrosen",
+    "author": "Adolf Pichler",
+    "path": "/authors/adolf-pichler/books/adolf-pichler-letzte-alpenrosen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Stoltze: Humoresken",
+    "author": "(Karl) Adolf Stoltze",
+    "path": "/authors/karl-adolf-stoltze/books/adolf-stoltze-humoresken/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolf Vögtlin: Heinrich Manesses Abenteuer und Schicksale",
+    "author": "Adolf Vögtlin",
+    "path": "/authors/adolf-voegtlin/books/adolf-voegtlin-heinrich-manesses-abenteuer-und-schicksale/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolph Freiherr Knigge: Benjamin Noldmann's Geschichte der Aufklärung in Abyssinien",
+    "author": "Adolph Freiherr Knigge",
+    "path": "/authors/adolph-freiherr-knigge/books/adolph-freiherr-knigge-benjamin-noldmanns-geschichte-der-aufklaerung-in-abyssinien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolph Freiherr Knigge: Die Reise nach Braunschweig",
+    "author": "Adolph Freiherr Knigge",
+    "path": "/authors/adolph-freiherr-knigge/books/adolph-freiherr-knigge-die-reise-nach-braunschweig/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolph Freiherr Knigge: Geschichte Ludwigs von Seelberg",
+    "author": "Adolph Freiherr Knigge",
+    "path": "/authors/adolph-freiherr-knigge/books/adolph-freiherr-knigge-geschichte-ludwigs-von-seelberg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adolph Freyherr Knigge: Politisches Glaubensbekenntniß",
+    "author": "Adolph Freiherr Knigge",
+    "path": "/authors/adolph-freiherr-knigge/books/adolph-freyherr-knigge-politisches-glaubensbekenntniss/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adrastea",
+    "author": "Johann Gottfried Herder",
+    "path": "/authors/johann-gottfried-herder/books/adrastea/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Adrienne",
+    "author": "Carl Sternheim",
+    "path": "/authors/carl-sternheim/books/adrienne/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aëlita",
+    "author": "Alexei Nikolajewitsch Tolstoi",
+    "path": "/authors/alexei-nikolajewitsch-tolstoi/books/alita/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aeltere Dichter, Schlacht- und Volkslieder der Schweizer",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/aeltere-dichter-schlacht-und-volkslieder-der-schweizer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aesop: Fabeln",
+    "author": "Aesop",
+    "path": "/authors/aesop/books/aesop-fabeln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aesopische Fabeln",
+    "author": "Aesop",
+    "path": "/authors/aesop/books/aesopische-fabeln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aesthetische Studien. - Sprachliche Studien. - Aphorismen.",
+    "author": "Franz Grillparzer",
+    "path": "/authors/franz-grillparzer/books/aesthetische-studien-sprachliche-studien-aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Afra",
+    "author": "Heinrich Hansjakob",
+    "path": "/authors/heinrich-hansjakob/books/afra/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Afraja König von Lappland",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/afraja-koenig-von-lappland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Afrikanisches Skizzenbuch",
+    "author": "Georg Schweinfurth",
+    "path": "/authors/georg-schweinfurth/books/afrikanisches-skizzenbuch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Agamemnon",
+    "author": "Aischylos",
+    "path": "/authors/aischylos/books/agamemnon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Agathodämon",
+    "author": "Christoph Martin Wieland",
+    "path": "/authors/christoph-martin-wieland/books/agathodaemon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Agnes Bernauer",
+    "author": "Christian Friedrich Hebbel",
+    "path": "/authors/christian-friedrich-hebbel/books/agnes-bernauer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Agnes Sapper: Werden und Wachsen",
+    "author": "Agnes Sapper",
+    "path": "/authors/agnes-sapper/books/agnes-sapper-werden-und-wachsen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ahasverus",
+    "author": "Hans Christian Andersen",
+    "path": "/authors/hans-christian-andersen/books/ahasverus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ahasverus in Rom",
+    "author": "Robert Hamerling",
+    "path": "/authors/robert-hamerling/books/ahasverus-in-rom/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ahnung und Gegenwart",
+    "author": "Joseph von Eichendorff",
+    "path": "/authors/joseph-von-eichendorff/books/ahnung-und-gegenwart/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aischylos: Agamemnon",
+    "author": "Aischylos",
+    "path": "/authors/aischylos/books/aischylos-agamemnon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aischylos: Die Eumeniden",
+    "author": "Aischylos",
+    "path": "/authors/aischylos/books/aischylos-die-eumeniden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aischylos: Die Perser",
+    "author": "Aischylos",
+    "path": "/authors/aischylos/books/aischylos-die-perser/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "A. Kopisch: Entdeckung der Blauen Grotte auf der Insel Capri",
+    "author": "August Kopisch",
+    "path": "/authors/august-kopisch/books/a-kopisch-entdeckung-der-blauen-grotte-auf-der-insel-capri/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Akte",
+    "author": "Alexandre Dumas der Ältere",
+    "path": "/authors/alexandre-dumas-der-aeltere/books/akte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aktenfaszikel 113",
+    "author": "Émile Gaboriau",
+    "path": "/authors/emile-gaboriau/books/aktenfaszikel-113/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aktenmäßige Geschichte der Räuberbanden ...",
+    "author": "Ludwig Pfister",
+    "path": "/authors/ludwig-pfister/books/aktenmaessige-geschichte-der-raeuberbanden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aladdin und die Wunderlampe",
+    "author": "Ludwig Fulda",
+    "path": "/authors/ludwig-fulda/books/aladdin-und-die-wunderlampe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alain René Lesage: Gil Blas von Santillana, Band 1",
+    "author": "Alain Lesage",
+    "path": "/authors/alain-lesage/books/alain-rene-lesage-gil-blas-von-santillana-band-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alain René Lesage: Gil Blas von Santillana, Band 2",
+    "author": "Alain Lesage",
+    "path": "/authors/alain-lesage/books/alain-rene-lesage-gil-blas-von-santillana-band-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alain René Lesage: Gil Blas von Santillana, Band 3",
+    "author": "Alain Lesage",
+    "path": "/authors/alain-lesage/books/alain-rene-lesage-gil-blas-von-santillana-band-3/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alain René Lesage: Gil Blas von Santillana, Band 4",
+    "author": "Alain Lesage",
+    "path": "/authors/alain-lesage/books/alain-rene-lesage-gil-blas-von-santillana-band-4/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alain René Lesage: Gil Blas von Santillana, Band 5",
+    "author": "Alain Lesage",
+    "path": "/authors/alain-lesage/books/alain-rene-lesage-gil-blas-von-santillana-band-5/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alain René Lesage: Gil Blas von Santillana, Band 6",
+    "author": "Alain Lesage",
+    "path": "/authors/alain-lesage/books/alain-rene-lesage-gil-blas-von-santillana-band-6/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alamontade",
+    "author": "Heinrich Zschokke",
+    "path": "/authors/heinrich-zschokke/books/alamontade/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alarm",
+    "author": "Alfred Schirokauer",
+    "path": "/authors/alfred-schirokauer/books/alarm/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alberta von Puttkamer: Gedichte",
+    "author": "Alberta von Puttkamer",
+    "path": "/authors/alberta-von-puttkamer/books/alberta-von-puttkamer-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albert Ehrenstein: Mörder aus Gerechtigkeit",
+    "author": "Albert Ehrenstein",
+    "path": "/authors/albert-ehrenstein/books/albert-ehrenstein-moerder-aus-gerechtigkeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albert Ehrenstein: Tubutsch",
+    "author": "Albert Ehrenstein",
+    "path": "/authors/albert-ehrenstein/books/albert-ehrenstein-tubutsch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albert Ruppersberg: Geschichte der Gemeinde und Bürgermeisterei Dudweiler",
+    "author": "Albert Ruppersberg",
+    "path": "/authors/albert-ruppersberg/books/albert-ruppersberg-geschichte-der-gemeinde-und-buergermeisterei-dudweiler/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albertuslegende",
+    "author": "Wilhelm Schmidtbonn",
+    "path": "/authors/wilhelm-schmidtbonn/books/albertuslegende/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albin Zollinger: Der Fröschlacher Kuckuck",
+    "author": "Albin Zollinger",
+    "path": "/authors/albin-zollinger/books/albin-zollinger-der-froeschlacher-kuckuck/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albion. Perlen britischer Lyrik",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/albion-perlen-britischer-lyrik/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Albrecht Schaeffer: Das Prisma",
+    "author": "Albrecht Schaeffer",
+    "path": "/authors/albrecht-schaeffer/books/albrecht-schaeffer-das-prisma/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Album geselliger Thorheiten",
+    "author": "Moritz Gottlieb Saphir",
+    "path": "/authors/moritz-gottlieb-saphir/books/album-geselliger-thorheiten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Album Primo-Avrilesque",
+    "author": "Alphonse Allais",
+    "path": "/authors/alphonse-allais/books/album-primo-avrilesque/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alceste",
+    "author": "Christoph Martin Wieland",
+    "path": "/authors/christoph-martin-wieland/books/alceste/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alcina und Alfonso",
+    "author": "Jakob Friedrich Lamprecht",
+    "path": "/authors/jakob-friedrich-lamprecht/books/alcina-und-alfonso/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander",
+    "author": "Klaus Heinrich Thomas Mann",
+    "path": "/authors/klaus-heinrich-thomas-mann/books/alexander/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander I.",
+    "author": "Dmitri Sergejewitsch Mereschkowski",
+    "path": "/authors/dmitri-sergejewitsch-mereschkowski/books/alexander-i/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander in Babylon",
+    "author": "Jakob Wassermann",
+    "path": "/authors/jakob-wassermann/books/alexander-in-babylon-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander in Babylon",
+    "author": "Jakob Wassermann",
+    "path": "/authors/jakob-wassermann/books/alexander-in-babylon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Petion",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/alexander-petion/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Roda Roda: Der Schnaps, der Rauchtabak und die verfluchte Liebe",
+    "author": "Sándor Friedrich Rosenfeld",
+    "path": "/authors/sndor-friedrich-rosenfeld/books/alexander-roda-roda-der-schnaps-der-rauchtabak-und-die-verfluchte-liebe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Roda Roda: Russenjagd",
+    "author": "Sándor Friedrich Rosenfeld",
+    "path": "/authors/sndor-friedrich-rosenfeld/books/alexander-roda-roda-russenjagd/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Roda Roda: Von Bienen, Drohnen und Baronen",
+    "author": "Sándor Friedrich Rosenfeld",
+    "path": "/authors/sndor-friedrich-rosenfeld/books/alexander-roda-roda-von-bienen-drohnen-und-baronen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Schmälzle",
+    "author": "Benno Rüttenauer",
+    "path": "/authors/benno-ruettenauer/books/alexander-schmaelzle/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Schöppner: Bayrische Sagen",
+    "author": "Alexander Schöppner",
+    "path": "/authors/alexander-schoeppner/books/alexander-schoeppner-bayrische-sagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander von Humboldt",
+    "author": "Hermann Klencke",
+    "path": "/authors/hermann-klencke/books/alexander-von-humboldt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander von Humboldt: Über das Universum",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren/books/alexander-von-humboldt-ueber-das-universum/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander von Humboldt: Über das Universum",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren-2/books/alexander-von-humboldt-ueber-das-universum/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alexander Xaver Gwerder: Gedichte",
+    "author": "Alexander Xaver Gwerder",
+    "path": "/authors/alexander-xaver-gwerder/books/alexander-xaver-gwerder-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfons Petzold: Der stählerne Schrei",
+    "author": "Alfons Petzold",
+    "path": "/authors/alfons-petzold/books/alfons-petzold-der-staehlerne-schrei/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfons Petzold: Sevarinde",
+    "author": "Alfons Petzold",
+    "path": "/authors/alfons-petzold/books/alfons-petzold-sevarinde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Bock: Der Flurschütz",
+    "author": "Alfred Bock",
+    "path": "/authors/alfred-bock/books/alfred-bock-der-flurschuetz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Brust: Der Lächler von Dunnersholm",
+    "author": "Alfred Brust",
+    "path": "/authors/alfred-brust/books/alfred-brust-der-laechler-von-dunnersholm/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Brust: Jutt und Jula",
+    "author": "Alfred Brust",
+    "path": "/authors/alfred-brust/books/alfred-brust-jutt-und-jula/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Brust: Spiele",
+    "author": "Alfred Brust",
+    "path": "/authors/alfred-brust/books/alfred-brust-spiele/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred - König der Angel-Sachsen",
+    "author": "Albrecht von Haller",
+    "path": "/authors/albrecht-von-haller/books/alfred-koenig-der-angel-sachsen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Lichtenstein: Gedichte",
+    "author": "Alfred Lichtenstein",
+    "path": "/authors/alfred-lichtenstein/books/alfred-lichtenstein-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Nobel der Erfinder des Dynamits und Gründer der Nobelstiftung",
+    "author": "Richard Hennig",
+    "path": "/authors/richard-hennig/books/alfred-nobel-der-erfinder-des-dynamits-und-gruender-der-nobelstiftung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Tennyson: Königsidyllen",
+    "author": "Alfred Tennyson",
+    "path": "/authors/alfred-tennyson/books/alfred-tennyson-koenigsidyllen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Wegeners letzte Grönlandfahrt",
+    "author": "Alfred Wegener",
+    "path": "/authors/alfred-wegener/books/alfred-wegeners-letzte-groenlandfahrt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Wolfenstein: Der Lebendige",
+    "author": "Alfred Wolfenstein",
+    "path": "/authors/alfred-wolfenstein/books/alfred-wolfenstein-der-lebendige/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alfred Wolfenstein: Die gefährlichen Engel",
+    "author": "Alfred Wolfenstein",
+    "path": "/authors/alfred-wolfenstein/books/alfred-wolfenstein-die-gefaehrlichen-engel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Algernon",
+    "author": "Charles Swinburne",
+    "path": "/authors/charles-swinburne/books/algernon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alice Berend: Die Bräutigame der Babette Bomberling",
+    "author": "Alice Berend",
+    "path": "/authors/alice-berend/books/alice-berend-die-braeutigame-der-babette-bomberling/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alice Berend: Frau Hempels Tochter",
+    "author": "Alice Berend",
+    "path": "/authors/alice-berend/books/alice-berend-frau-hempels-tochter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alice, oder die Geheimnisse",
+    "author": "Edward Bulwer-Lytton",
+    "path": "/authors/edward-bulwer-lytton/books/alice-oder-die-geheimnisse/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alkibiades",
+    "author": "Paul Heyse",
+    "path": "/authors/paul-heyse/books/alkibiades/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allah hu akbar",
+    "author": "Artur Heye",
+    "path": "/authors/artur-heye/books/allah-hu-akbar/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allan Garps letzte Stunde",
+    "author": "Walther Kabel",
+    "path": "/authors/walther-kabel/books/allan-garps-letzte-stunde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alle Galgenlieder",
+    "author": "Christian Morgenstern",
+    "path": "/authors/christian-morgenstern/books/alle-galgenlieder/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alle guten Geister!",
+    "author": "August Kopisch",
+    "path": "/authors/august-kopisch/books/alle-guten-geister/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allein und Frei. Erster Band",
+    "author": "Theodor Hermann Pantenius",
+    "path": "/authors/theodor-hermann-pantenius/books/allein-und-frei-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allein und Frei. Zweiter Band",
+    "author": "Theodor Hermann Pantenius",
+    "path": "/authors/theodor-hermann-pantenius/books/allein-und-frei-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alle jagen John Mulligan",
+    "author": "Friedrich Gerstäcker",
+    "path": "/authors/friedrich-gerstaecker/books/alle-jagen-john-mulligan/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Alle Kinder Gottes haben Flügel",
+    "author": "Eugene O'Neill",
+    "path": "/authors/eugene-oneill/books/alle-kinder-gottes-haben-fluegel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allemannische Gedichte",
+    "author": "Johann Peter Hebel",
+    "path": "/authors/johann-peter-hebel/books/allemannische-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allen Gewalten zum Trotz",
+    "author": "Erwin Carlé",
+    "path": "/authors/erwin-carle/books/allen-gewalten-zum-trotz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerhand Kreuzköpf",
+    "author": "Karl Schönherr",
+    "path": "/authors/karl-schoenherr/books/allerhand-kreuzkoepf/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerlei Bayerisches und Böhmisches",
+    "author": "Rudolf Kubitschek",
+    "path": "/authors/rudolf-kubitschek/books/allerlei-bayerisches-und-boehmisches/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerlei Gutes für die festlichen Stunden",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren/books/allerlei-gutes-fuer-die-festlichen-stunden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerlei Leute – Erster Band",
+    "author": "Alfred von Hedenstjerna",
+    "path": "/authors/alfred-von-hedenstjerna/books/allerlei-leute-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerleirauh",
+    "author": "Otto Stoessl",
+    "path": "/authors/otto-stoessl/books/allerleirauh/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Allerseelen",
+    "author": "Ludwig Anzengruber",
+    "path": "/authors/ludwig-anzengruber/books/allerseelen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anne-Susanne",
+    "author": "Joseph von Lauff",
+    "path": "/authors/joseph-von-lauff/books/anne-susanne/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annette von Droste-Hülshoff: Die Judenbuche",
+    "author": "Annette von Droste-Hülshoff",
+    "path": "/authors/annette-von-droste-huelshoff/books/annette-von-droste-huelshoff-die-judenbuche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Annette von Droste-Hülshoff: Gedichte",
+    "author": "Annette von Droste-Hülshoff",
+    "path": "/authors/annette-von-droste-huelshoff/books/annette-von-droste-huelshoff-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ann Vickers",
+    "author": "Sinclair Lewis",
+    "path": "/authors/sinclair-lewis/books/ann-vickers/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anonymus: Der wunderbare Hund",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren/books/anonymus-der-wunderbare-hund/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anonymus: Der wunderbare Hund",
+    "author": "Anonyme oder unbekannte Autoren",
+    "path": "/authors/anonyme-oder-unbekannte-autoren-2/books/anonymus-der-wunderbare-hund/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ansas und Grita",
+    "author": "Ernst Wichert",
+    "path": "/authors/ernst-wichert/books/ansas-und-grita/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anselmus Rabiosus Reise durch Ober-Deutschland",
+    "author": "Wilhelm Ludwig Wekhrlin",
+    "path": "/authors/wilhelm-ludwig-wekhrlin/books/anselmus-rabiosus-reise-durch-ober-deutschland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ansichten der Natur",
+    "author": "(Friedrich Wilhelm Heinrich) Alexander Freiherr von Humboldt",
+    "path": "/authors/friedrich-wilhelm-heinrich-alexander-freiherr-von-humboldt/books/ansichten-der-natur/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ansichten vom Niederrhein, von Brabant, Flandern, Holland, England und Frankreich. Erster Theil.",
+    "author": "Georg Forster",
+    "path": "/authors/georg-forster/books/ansichten-vom-niederrhein-von-brabant-flandern-holland-england-und-frankreich-erster-theil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ansichten vom Niederrhein, von Brabant, Flandern, Holland, England und Frankreich. Zweiter Theil.",
+    "author": "Georg Forster",
+    "path": "/authors/georg-forster/books/ansichten-vom-niederrhein-von-brabant-flandern-holland-england-und-frankreich-zweiter-theil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Antarctic. Band I",
+    "author": "Otto Nordenskjöld",
+    "path": "/authors/otto-nordenskjoeld/books/antarctic-band-i/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Antarctic. Band II",
+    "author": "Otto Nordenskjöld",
+    "path": "/authors/otto-nordenskjoeld/books/antarctic-band-ii/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anteil der Arbeit an der Menschwerdung des Affen",
+    "author": "Friedrich Engels",
+    "path": "/authors/friedrich-engels/books/anteil-der-arbeit-an-der-menschwerdung-des-affen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anthologie aus den Werken",
+    "author": "Leopold Schefer",
+    "path": "/authors/leopold-schefer/books/anthologie-aus-den-werken/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anthologie [aus seinen Werken]",
+    "author": "Henrich Steffens",
+    "path": "/authors/henrich-steffens/books/anthologie-aus-seinen-werken/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Antigone",
+    "author": "Sophokles",
+    "path": "/authors/sophokles/books/antigone/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Antigone",
+    "author": "Walter Hasenclever",
+    "path": "/authors/walter-hasenclever/books/antigone/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Antigonos",
+    "author": "Karl Adolph Gjellerup",
+    "path": "/authors/karl-adolph-gjellerup/books/antigonos/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Antisemitismus?",
+    "author": "Friedrich von Oppeln-Bronikowski",
+    "path": "/authors/friedrich-von-oppeln-bronikowski/books/antisemitismus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anton Bruckner",
+    "author": "Max von Millenkovich",
+    "path": "/authors/max-von-millenkovich/books/anton-bruckner/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anton Bruckner",
+    "author": "Oskar Loerke",
+    "path": "/authors/oskar-loerke/books/anton-bruckner/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anton Kuh: Von Goethe abwärts",
+    "author": "Anton Kuh",
+    "path": "/authors/anton-kuh/books/anton-kuh-von-goethe-abwaerts/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anton Notenquetscher",
+    "author": "Alexander Moszkowski",
+    "path": "/authors/alexander-moszkowski/books/anton-notenquetscher/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anton Tschechow: Erzählungen",
+    "author": "Anton Tschechov",
+    "path": "/authors/anton-tschechov/books/anton-tschechow-erzaehlungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anton und Gerda",
+    "author": "Hans Fallada",
+    "path": "/authors/hans-fallada/books/anton-und-gerda/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Anzengruber",
+    "author": "Anton Bettelheim",
+    "path": "/authors/anton-bettelheim/books/anzengruber/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "A Pfännel Eigeschniettne",
+    "author": "Louis Riedel",
+    "path": "/authors/louis-riedel/books/a-pfaennel-eigeschniettne/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen",
+    "author": "Arthur Schopenhauer",
+    "path": "/authors/arthur-schopenhauer/books/aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen",
+    "author": "(Johann Jakob) Wilhelm Heinse",
+    "path": "/authors/johann-jakob-wilhelm-heinse/books/aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen",
+    "author": "Karl Kraus",
+    "path": "/authors/karl-kraus/books/aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen",
+    "author": "Ludwig Anzengruber",
+    "path": "/authors/ludwig-anzengruber/books/aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen",
+    "author": "Novalis",
+    "path": "/authors/novalis/books/aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen",
+    "author": "Oscar Wilde",
+    "path": "/authors/oscar-wilde/books/aphorismen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen aus Stendhal",
+    "author": "Henri Beyle",
+    "path": "/authors/henri-beyle/books/aphorismen-aus-stendhal/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen (Sudelbücher)",
+    "author": "Georg Christoph Lichtenberg",
+    "path": "/authors/georg-christoph-lichtenberg/books/aphorismen-sudelbuecher/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphorismen und Reime",
+    "author": "Wilhelm Busch",
+    "path": "/authors/wilhelm-busch/books/aphorismen-und-reime/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphrodite",
+    "author": "Pierre Louÿs",
+    "path": "/authors/pierre-lous/books/aphrodite/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aphrodite/Herakles' Erdenfahrt",
+    "author": "Carl Spitteler",
+    "path": "/authors/carl-spitteler/books/aphroditeherakles-erdenfahrt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Apologie des Sokrates",
+    "author": "Platon",
+    "path": "/authors/platon/books/apologie-des-sokrates/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Appell an den Geist. Texte und Geschichten",
+    "author": "Erich Mühsam",
+    "path": "/authors/erich-muehsam/books/appell-an-den-geist-texte-und-geschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Appelschnut",
+    "author": "Otto Ernst",
+    "path": "/authors/otto-ernst/books/appelschnut/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Apuleius: Der goldene Esel",
+    "author": "Apuleius",
+    "path": "/authors/apuleius/books/apuleius-der-goldene-esel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Apuleius: Die Geschichte von dem Mann im Faß",
+    "author": "Apuleius",
+    "path": "/authors/apuleius/books/apuleius-die-geschichte-von-dem-mann-im-fass/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Apulejus: Amor und Psyche",
+    "author": "Apuleius",
+    "path": "/authors/apuleius/books/apulejus-amor-und-psyche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aquis submersus",
+    "author": "Theodor Storm",
+    "path": "/authors/theodor-storm/books/aquis-submersus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arabella und andere Novellen",
+    "author": "Karl Theodor Schultz",
+    "path": "/authors/karl-theodor-schultz/books/arabella-und-andere-novellen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arabella von Byrnswack",
+    "author": "Johann Gabriel Seidl",
+    "path": "/authors/johann-gabriel-seidl/books/arabella-von-byrnswack/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arabische Erzählungen aus der Zeit der Kalifen",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/arabische-erzaehlungen-aus-der-zeit-der-kalifen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arabische Erzählungen aus der Zeit der Kalifen",
+    "author": "Eduard Sachau",
+    "path": "/authors/eduard-sachau/books/arabische-erzaehlungen-aus-der-zeit-der-kalifen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Araspes und Panthea",
+    "author": "Christoph Martin Wieland",
+    "path": "/authors/christoph-martin-wieland/books/araspes-und-panthea/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arbeit",
+    "author": "Emile Zola",
+    "path": "/authors/emile-zola/books/arbeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Archambauld",
+    "author": "Ernst von Wildenbruch",
+    "path": "/authors/ernst-von-wildenbruch/books/archambauld/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Archimedes in Alexandrien",
+    "author": "Egmont Colerus",
+    "path": "/authors/egmont-colerus/books/archimedes-in-alexandrien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Archiv für Kriminalanthropologie und Kriminalistik. Siebenundvierzigster Band",
+    "author": "Hans Gross",
+    "path": "/authors/hans-gross/books/archiv-fuer-kriminalanthropologie-und-kriminalistik-siebenundvierzigster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ardent Troughton oder Abenteuer eines Kaufmanns",
+    "author": "Frederick Marryat",
+    "path": "/authors/frederick-marryat/books/ardent-troughton-oder-abenteuer-eines-kaufmanns/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ardistan und Dschinnistan. 1. Band",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/ardistan-und-dschinnistan-1-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ardistan und Dschinnistan. 2. Band",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/ardistan-und-dschinnistan-2-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ariane",
+    "author": "Jean Schopfer",
+    "path": "/authors/jean-schopfer/books/ariane/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ariel's Offenbarungen",
+    "author": "Achim von Arnim",
+    "path": "/authors/achim-von-arnim/books/ariels-offenbarungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arien und Bänkel aus Altwien",
+    "author": "Oskar Wiener",
+    "path": "/authors/oskar-wiener/books/arien-und-baenkel-aus-altwien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ariost: Rasender Roland, Band 1",
+    "author": "Ludovico Ariosto",
+    "path": "/authors/ludovico-ariosto/books/ariost-rasender-roland-band-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ariost: Rasender Roland, Band 2",
+    "author": "Ludovico Ariosto",
+    "path": "/authors/ludovico-ariosto/books/ariost-rasender-roland-band-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ariost: Rasender Roland, Band 3",
+    "author": "Ludovico Ariosto",
+    "path": "/authors/ludovico-ariosto/books/ariost-rasender-roland-band-3/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ariost: Rasender Roland, Band 4",
+    "author": "Ludovico Ariosto",
+    "path": "/authors/ludovico-ariosto/books/ariost-rasender-roland-band-4/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aristipp",
+    "author": "Christoph Martin Wieland",
+    "path": "/authors/christoph-martin-wieland/books/aristipp/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aristoteles",
+    "author": "Herman Siebeck",
+    "path": "/authors/herman-siebeck/books/aristoteles/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aristoteles: Nikomachische Ethik",
+    "author": "Aristoteles",
+    "path": "/authors/aristoteles/books/aristoteles-nikomachische-ethik/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aristoteles: Politik",
+    "author": "Aristoteles",
+    "path": "/authors/aristoteles/books/aristoteles-politik/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arkadij Awertschenko: Kurzgeschichten",
+    "author": "Arkadi Timofejewitsch Awertschenko",
+    "path": "/authors/arkadi-timofejewitsch-awertschenko/books/arkadij-awertschenko-kurzgeschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Armance",
+    "author": "Henri Beyle",
+    "path": "/authors/henri-beyle/books/armance/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Armand: Saat und Ernte",
+    "author": "Friedrich Strubberg",
+    "path": "/authors/friedrich-strubberg/books/armand-saat-und-ernte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arme Leute",
+    "author": "Fjodor Michailowitsch Dostojewski",
+    "path": "/authors/fjodor-michailowitsch-dostojewski/books/arme-leute/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arme Leute - Erzählungen",
+    "author": "Carl Brosbøll",
+    "path": "/authors/carl-brosbll/books/arme-leute-erzaehlungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arme Thea!",
+    "author": "Rudolf Stratz",
+    "path": "/authors/rudolf-stratz/books/arme-thea/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Armut",
+    "author": "Anton Wildgans",
+    "path": "/authors/anton-wildgans/books/armut/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arno Holz: Gedichte",
+    "author": "Arno Holz",
+    "path": "/authors/arno-holz/books/arno-holz-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arno Holz: Sonnenfinsternis",
+    "author": "Arno Holz",
+    "path": "/authors/arno-holz/books/arno-holz-sonnenfinsternis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arno Holz: Sozialaristokraten",
+    "author": "Arno Holz",
+    "path": "/authors/arno-holz/books/arno-holz-sozialaristokraten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arnold Frank",
+    "author": "Stephan von Millenkovich",
+    "path": "/authors/stephan-von-millenkovich/books/arnold-frank/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ars amandi",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/ars-amandi/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arsène Guillot",
+    "author": "Prosper Mérimée",
+    "path": "/authors/prosper-merimee/books/arsene-guillot/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arsène Lupin heiratet",
+    "author": "Maurice Leblanc",
+    "path": "/authors/maurice-leblanc/books/arsene-lupin-heiratet/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Achleitner: Geschichten aus den Bergen",
+    "author": "Arthur Achleitner",
+    "path": "/authors/arthur-achleitner/books/arthur-achleitner-geschichten-aus-den-bergen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Aronymus",
+    "author": "Else Lasker-Schüler",
+    "path": "/authors/else-lasker-schueler/books/arthur-aronymus-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Aronymus und seine Väter",
+    "author": "Else Lasker-Schüler",
+    "path": "/authors/else-lasker-schueler/books/arthur-aronymus-und-seine-vaeter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Fitger: Gedichte",
+    "author": "Arthur Fitger",
+    "path": "/authors/arthur-fitger/books/arthur-fitger-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Adela Bourkes Begegnung",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-adela-bourkes-begegnung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Amerika heute und morgen",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-amerika-heute-und-morgen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Das unruhige Asien",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-das-unruhige-asien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Der Narrenbaedeker",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-der-narrenbaedeker/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Drei Monate in Sowjet-Rußland",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-drei-monate-in-sowjet-russland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Geschichten aus zwei Welten",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-geschichten-aus-zwei-welten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Reise durch das jüdische Palästina",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-reise-durch-das-juedische-palaestina/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Holitscher: Schlafwandler",
+    "author": "Arthur Holitscher",
+    "path": "/authors/arthur-holitscher/books/arthur-holitscher-schlafwandler/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Kahane: Clemens und seine Mädchen",
+    "author": "Arthur Kahane",
+    "path": "/authors/arthur-kahane/books/arthur-kahane-clemens-und-seine-maedchen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Kahane: Der Schauspieler",
+    "author": "Arthur Kahane",
+    "path": "/authors/arthur-kahane/books/arthur-kahane-der-schauspieler/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Kahane: Die Thimigs",
+    "author": "Arthur Kahane",
+    "path": "/authors/arthur-kahane/books/arthur-kahane-die-thimigs/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Kahane: Tagebuch des Dramaturgen",
+    "author": "Arthur Kahane",
+    "path": "/authors/arthur-kahane/books/arthur-kahane-tagebuch-des-dramaturgen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Kahane: Theater",
+    "author": "Arthur Kahane",
+    "path": "/authors/arthur-kahane/books/arthur-kahane-theater/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Kahane: Willkommen und Abschied",
+    "author": "Arthur Kahane",
+    "path": "/authors/arthur-kahane/books/arthur-kahane-willkommen-und-abschied/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Albine",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-albine/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Amerika",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-amerika/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Casanovas Heimfahrt",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-casanovas-heimfahrt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Das Schicksal des Freiherrn von Leisenbohg",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-das-schicksal-des-freiherrn-von-leisenbohg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der Andere",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-andere/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der blinde Geronimo und sein Bruder (1)",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-blinde-geronimo-und-sein-bruder-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler – Der Ehrentag",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-ehrentag/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der einsame Weg",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-einsame-weg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der Fürst ist im Hause",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-fuerst-ist-im-hause/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der grüne Kakadu",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-gruene-kakadu/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der Ruf des Lebens",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-ruf-des-lebens/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der Schleier der Beatrice",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-schleier-der-beatrice/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der Sohn",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-sohn/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Der Weg ins Freie",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-weg-ins-freie/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler – Der Witwer",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-der-witwer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die Braut",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-braut/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die drei Elixiere",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-drei-elixiere/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die dreifache Warnung",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-dreifache-warnung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die Frau des Richters",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-frau-des-richters/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die Frau des Weisen",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-frau-des-weisen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die Gefährtin",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-gefaehrtin/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Die Toten schweigen",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-die-toten-schweigen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Doktor Gräsler, Badearzt",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-doktor-graesler-badearzt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Erbschaft",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-erbschaft/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Er wartet auf den vazierenden Gott",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-er-wartet-auf-den-vazierenden-gott/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Flucht in die Finsternis",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-flucht-in-die-finsternis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Fräulein Else",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-fraeulein-else/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Frühlingsnacht im Seziersaal",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-fruehlingsnacht-im-seziersaal/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Gespräch in der Kaffeehausecke",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-gespraech-in-der-kaffeehausecke/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Leutnant Gustl (1)",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-leutnant-gustl-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Liebelei",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-liebelei/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Marionetten",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-marionetten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Mein Freund Ypsilon",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-mein-freund-ypsilon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Paracelsus",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-paracelsus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Reichtum",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-reichtum/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Spiel im Morgengrauen",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-spiel-im-morgengrauen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Sterben",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-sterben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Therese",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-therese/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Traumnovelle / 1",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-traumnovelle-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Welch eine Melodie",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-welch-eine-melodie/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schnitzler: Zwischenspiel",
+    "author": "Arthur Schnitzler",
+    "path": "/authors/arthur-schnitzler/books/arthur-schnitzler-zwischenspiel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schopenhauer: Die Kunst, Recht zu behalten",
+    "author": "Arthur Schopenhauer",
+    "path": "/authors/arthur-schopenhauer/books/arthur-schopenhauer-die-kunst-recht-zu-behalten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arthur Schopenhauer's handschriftlicher Nachlaß – Vorlesungen und Abhandlungen",
+    "author": "Arthur Schopenhauer",
+    "path": "/authors/arthur-schopenhauer/books/arthur-schopenhauers-handschriftlicher-nachlass-vorlesungen-und-abhandlungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Artur Landsberger: Bankhaus Reichenbach",
+    "author": "Artur Landsberger",
+    "path": "/authors/artur-landsberger/books/artur-landsberger-bankhaus-reichenbach/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Artur Landsberger: Emil",
+    "author": "Artur Landsberger",
+    "path": "/authors/artur-landsberger/books/artur-landsberger-emil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Artur Landsberger: Liebe und Bananen",
+    "author": "Artur Landsberger",
+    "path": "/authors/artur-landsberger/books/artur-landsberger-liebe-und-bananen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Artur und Squirrel",
+    "author": "Johanna Spyri geb. Heusser",
+    "path": "/authors/johanna-spyri-geb-heusser/books/artur-und-squirrel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Arzneybüchlein für Menschen und Vieh",
+    "author": "Johann Georg Friedrich Jacobi",
+    "path": "/authors/johann-georg-friedrich-jacobi/books/arzneybuechlein-fuer-menschen-und-vieh/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Asche",
+    "author": "Herbert Hirschberg",
+    "path": "/authors/herbert-hirschberg/books/asche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ascheberger Sprüch",
+    "author": "Gustav Trockenbrodt",
+    "path": "/authors/gustav-trockenbrodt/books/ascheberger-spruech/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aschermittwoch",
+    "author": "Otto Julius Bierbaum",
+    "path": "/authors/otto-julius-bierbaum/books/aschermittwoch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "A. S. der Unsichtbare",
+    "author": "Edgar Wallace",
+    "path": "/authors/edgar-wallace/books/as-der-unsichtbare/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Asiatische Novellen",
+    "author": "Arthur de Gobineau",
+    "path": "/authors/arthur-de-gobineau/books/asiatische-novellen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Asinaria",
+    "author": "Titus Maccius Plautus",
+    "path": "/authors/titus-maccius-plautus/books/asinaria/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aslauga's Ritter",
+    "author": "Friedrich de la Motte Fouqué",
+    "path": "/authors/friedrich-de-la-motte-fouque/books/aslaugas-ritter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aspasia",
+    "author": "Robert Hamerling",
+    "path": "/authors/robert-hamerling/books/aspasia/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Astoria",
+    "author": "Jura Soyfer",
+    "path": "/authors/jura-soyfer/books/astoria/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Athleten",
+    "author": "Olga Wohlbrück",
+    "path": "/authors/olga-wohlbrueck/books/athleten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Atlantis",
+    "author": "Gerhart Hauptmann",
+    "path": "/authors/gerhart-hauptmann/books/atlantis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Atlantis",
+    "author": "Hans Dominik",
+    "path": "/authors/hans-dominik/books/atlantis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Atli der Bestmann/Tobias",
+    "author": "Ernst Wiechert",
+    "path": "/authors/ernst-wiechert/books/atli-der-bestmanntobias/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Atomgewicht 500",
+    "author": "Hans Dominik",
+    "path": "/authors/hans-dominik/books/atomgewicht-500/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Atta Troll",
+    "author": "Heinrich Heine",
+    "path": "/authors/heinrich-heine/books/atta-troll/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Attila",
+    "author": "Felix Dahn",
+    "path": "/authors/felix-dahn/books/attila/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Attische Sonette",
+    "author": "Theodor Däubler",
+    "path": "/authors/theodor-daeubler/books/attische-sonette/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auch eine Liebe",
+    "author": "Theodor Mügge",
+    "path": "/authors/theodor-muegge/books/auch-eine-liebe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auch Einer",
+    "author": "Friedrich Theodor Vischer",
+    "path": "/authors/friedrich-theodor-vischer/books/auch-einer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auch ich war in Paris",
+    "author": "Ulrich Hegner",
+    "path": "/authors/ulrich-hegner/books/auch-ich-war-in-paris/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Abbruch ...",
+    "author": "Max Nordau",
+    "path": "/authors/max-nordau/books/auf-abbruch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf dem Felde der Ehre",
+    "author": "Henryk Sienkiewicz",
+    "path": "/authors/henryk-sienkiewicz/books/auf-dem-felde-der-ehre/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf dem »großen Wasser«",
+    "author": "Henryk Sienkiewicz",
+    "path": "/authors/henryk-sienkiewicz/books/auf-dem-grossen-wasser/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf dem Heilwigshof",
+    "author": "Marie Hirsch",
+    "path": "/authors/marie-hirsch/books/auf-dem-heilwigshof/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf dem Kriegspfade",
+    "author": "Sophie Wörishöffer",
+    "path": "/authors/sophie-woerishoeffer/books/auf-dem-kriegspfade/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf dem Staatshof",
+    "author": "Theodor Storm",
+    "path": "/authors/theodor-storm/books/auf-dem-staatshof/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf dem Vestenstein",
+    "author": "Wilhelm Jensen",
+    "path": "/authors/wilhelm-jensen/books/auf-dem-vestenstein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf den Antillen",
+    "author": "Ferdinand Emmerich",
+    "path": "/authors/ferdinand-emmerich/books/auf-den-antillen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf den Palau-Inseln",
+    "author": "Karl Semper",
+    "path": "/authors/karl-semper/books/auf-den-palau-inseln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf den Strömen der Welt zu den Meeren Gottes",
+    "author": "Gustav Schüler",
+    "path": "/authors/gustav-schueler/books/auf-den-stroemen-der-welt-zu-den-meeren-gottes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der alten Fährte",
+    "author": "Bret Harte",
+    "path": "/authors/bret-harte/books/auf-der-alten-faehrte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der anderen Seite",
+    "author": "Johannes Trojan",
+    "path": "/authors/johannes-trojan/books/auf-der-anderen-seite/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Fährte des Höhlenlöwen",
+    "author": "Franz Heinrich Achermann",
+    "path": "/authors/franz-heinrich-achermann/books/auf-der-faehrte-des-hoehlenloewen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Höhe. Dritter Band",
+    "author": "Berthold Auerbach",
+    "path": "/authors/berthold-auerbach/books/auf-der-hoehe-dritter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Höhe. Erster Band",
+    "author": "Berthold Auerbach",
+    "path": "/authors/berthold-auerbach/books/auf-der-hoehe-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Höhe. Vierter Band",
+    "author": "Berthold Auerbach",
+    "path": "/authors/berthold-auerbach/books/auf-der-hoehe-vierter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Höhe. Zweiter Band",
+    "author": "Berthold Auerbach",
+    "path": "/authors/berthold-auerbach/books/auf-der-hoehe-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Rast",
+    "author": "Jack London",
+    "path": "/authors/jack-london/books/auf-der-rast/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Rast/To the Man on Trail",
+    "author": "Jack London",
+    "path": "/authors/jack-london/books/auf-der-rastto-the-man-on-trail/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Spur des Goldes",
+    "author": "Frederick Schiller Faust",
+    "path": "/authors/frederick-schiller-faust/books/auf-der-spur-des-goldes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Universität",
+    "author": "Edmund Hoefer",
+    "path": "/authors/edmund-hoefer/books/auf-der-universitaet/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Universität",
+    "author": "Theodor Storm",
+    "path": "/authors/theodor-storm/books/auf-der-universitaet/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Wallfahrt",
+    "author": "Ludwig Ganghofer",
+    "path": "/authors/ludwig-ganghofer/books/auf-der-wallfahrt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Wegwacht",
+    "author": "Emil Ertl",
+    "path": "/authors/emil-ertl/books/auf-der-wegwacht/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf der Wildbahn / Hoh Rüd'hoh!",
+    "author": "Hermann Löns",
+    "path": "/authors/hermann-loens/books/auf-der-wildbahn-hoh-ruedhoh/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf einsamen Wegen in Nordost-Sibirien",
+    "author": "Oscar Iden-Zeller",
+    "path": "/authors/oscar-iden-zeller/books/auf-einsamen-wegen-in-nordost-sibirien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Englands Pharisäerinsel",
+    "author": "John Galsworthy",
+    "path": "/authors/john-galsworthy/books/auf-englands-pharisaeerinsel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufenthalt in Frankreich, Ausflug an den Rhein und zweiter Besuch in der Schweiz",
+    "author": "James Fenimore Cooper",
+    "path": "/authors/james-fenimore-cooper/books/aufenthalt-in-frankreich-ausflug-an-den-rhein-und-zweiter-besuch-in-der-schweiz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung - 1. Band",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-1-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung - 2. Band",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-2-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus großen Höhen",
+    "author": "Georg Freiherr von Ompteda",
+    "path": "/authors/georg-freiherr-von-ompteda/books/aus-grossen-hoehen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus guter Familie",
+    "author": "Gabriele Reuter",
+    "path": "/authors/gabriele-reuter/books/aus-guter-familie/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Hafenschenken und Jungfernstuben",
+    "author": "Kurt Küchler",
+    "path": "/authors/kurt-kuechler/books/aus-hafenschenken-und-jungfernstuben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Halb-Asien – Zweiter Band",
+    "author": "Karl Emil Franzos",
+    "path": "/authors/karl-emil-franzos/books/aus-halb-asien-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Heimat und Kindheit und glücklicher Zeit",
+    "author": "Heinrich Scharrelmann",
+    "path": "/authors/heinrich-scharrelmann/books/aus-heimat-und-kindheit-und-gluecklicher-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus »Hyperion«",
+    "author": "Henry Wadsworth Longfellow",
+    "path": "/authors/henry-wadsworth-longfellow/books/aus-hyperion/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Indiens Glut",
+    "author": "Rudyard Kipling",
+    "path": "/authors/rudyard-kipling/books/aus-indiens-glut/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus indischer Seele",
+    "author": "Rabindranath Tagore",
+    "path": "/authors/rabindranath-tagore/books/aus-indischer-seele/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Jugendleben und Buch der Kindheit.",
+    "author": "Bogumil Goltz",
+    "path": "/authors/bogumil-goltz/books/aus-jugendleben-und-buch-der-kindheit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus jungen Tagen",
+    "author": "Gustav Johannes Wied",
+    "path": "/authors/gustav-johannes-wied/books/aus-jungen-tagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus jungen Tagen",
+    "author": "Henrik Pontoppidan",
+    "path": "/authors/henrik-pontoppidan/books/aus-jungen-tagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Jurte und Kraal",
+    "author": "Gisela Kühn",
+    "path": "/authors/gisela-kuehn/books/aus-jurte-und-kraal/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Ketten und Banden",
+    "author": "F. Bernard",
+    "path": "/authors/f-bernard/books/aus-ketten-und-banden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus märkischer Vergangenheit",
+    "author": "M. Bartz",
+    "path": "/authors/m-bartz/books/aus-maerkischer-vergangenheit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinem Leben. 1866-1917",
+    "author": "Hans von Seeckt",
+    "path": "/authors/hans-von-seeckt/books/aus-meinem-leben-1866-1917/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinem Leben – Dritter Teil",
+    "author": "August Bebel",
+    "path": "/authors/august-bebel/books/aus-meinem-leben-dritter-teil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinem Leben – Erster Teil",
+    "author": "August Bebel",
+    "path": "/authors/august-bebel/books/aus-meinem-leben-erster-teil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinem Leben – Zweiter Teil",
+    "author": "August Bebel",
+    "path": "/authors/august-bebel/books/aus-meinem-leben-zweiter-teil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinem Skizzenbuche",
+    "author": "Friedrich Spielhagen",
+    "path": "/authors/friedrich-spielhagen/books/aus-meinem-skizzenbuche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinem Tagebuch",
+    "author": "Carl Hauptmann",
+    "path": "/authors/carl-hauptmann/books/aus-meinem-tagebuch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meinen Kindertagen",
+    "author": "Selma Lagerlöf",
+    "path": "/authors/selma-lagerloef/books/aus-meinen-kindertagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meiner Dozentenzeit in Heidelberg",
+    "author": "Adolf Kussmaul",
+    "path": "/authors/adolf-kussmaul/books/aus-meiner-dozentenzeit-in-heidelberg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus meiner Jugend",
+    "author": "Christian Friedrich Hebbel",
+    "path": "/authors/christian-friedrich-hebbel/books/aus-meiner-jugend/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Mizi's Memoiren",
+    "author": "Jenny Dirnböck-Schulz",
+    "path": "/authors/jenny-dirnboeck-schulz/books/aus-mizis-memoiren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Morgenland und Abendland",
+    "author": "Friedrich von Bodenstedt",
+    "path": "/authors/friedrich-von-bodenstedt/books/aus-morgenland-und-abendland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Nacht zum Licht",
+    "author": "Frida Hummel",
+    "path": "/authors/frida-hummel/books/aus-nacht-zum-licht/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Peter Most's Jugendjahren",
+    "author": "Walter Christmas",
+    "path": "/authors/walter-christmas/books/aus-peter-mosts-jugendjahren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Rumis Diwan",
+    "author": "Dschalal ad-Din Muhammad Rumi",
+    "path": "/authors/dschalal-ad-din-muhammad-rumi/books/aus-rumis-diwan/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Saadis Bustan und Gulistan",
+    "author": "Musliheddin Sadi",
+    "path": "/authors/musliheddin-sadi/books/aus-saadis-bustan-und-gulistan/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus See und Sand – Erster Band",
+    "author": "Wilhelm Jensen",
+    "path": "/authors/wilhelm-jensen/books/aus-see-und-sand-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus See und Sand – Zweiter Band",
+    "author": "Wilhelm Jensen",
+    "path": "/authors/wilhelm-jensen/books/aus-see-und-sand-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus sonnigen Ländern",
+    "author": "Franz Herold",
+    "path": "/authors/franz-herold/books/aus-sonnigen-laendern/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aussterbende Tiere: Biber, Nerz, Luchs, Uhu",
+    "author": "Kurt Floericke",
+    "path": "/authors/kurt-floericke/books/aussterbende-tiere-biber-nerz-luchs-uhu/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus toten Tagen",
+    "author": "George Moore",
+    "path": "/authors/george-moore/books/aus-toten-tagen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Australien",
+    "author": "Friedrich Gerstäcker",
+    "path": "/authors/friedrich-gerstaecker/books/australien/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Austriaca",
+    "author": "Hermann Bahr",
+    "path": "/authors/hermann-bahr/books/austriaca/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Austriaca in Prosa und Versen",
+    "author": "Anton Wildgans",
+    "path": "/authors/anton-wildgans/books/austriaca-in-prosa-und-versen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Trotzkopfs Ehe",
+    "author": "Else Wildenhagen",
+    "path": "/authors/else-wildenhagen/books/aus-trotzkopfs-ehe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus unserer Zeit - Geschichten",
+    "author": "Hermine Villinger",
+    "path": "/authors/hermine-villinger/books/aus-unserer-zeit-geschichten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus unsern vier Wänden",
+    "author": "Rudolf Reichenau",
+    "path": "/authors/rudolf-reichenau/books/aus-unsern-vier-waenden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auswahl aus des Teufels Papieren",
+    "author": "Jean Paul",
+    "path": "/authors/jean-paul/books/auswahl-aus-des-teufels-papieren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auswahl aus seinen Schriften",
+    "author": "Bogumil Goltz",
+    "path": "/authors/bogumil-goltz/books/auswahl-aus-seinen-schriften/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auswahl aus seinen Schriften",
+    "author": "Montesquieu",
+    "path": "/authors/montesquieu/books/auswahl-aus-seinen-schriften/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auswahl Deutscher Gedichte für höhere Schulen",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/auswahl-deutscher-gedichte-fuer-hoehere-schulen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auswahl seiner Schriften",
+    "author": "(Wilhelm) Richard Wagner",
+    "path": "/authors/wilhelm-richard-wagner/books/auswahl-seiner-schriften/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus wilder Wurzel",
+    "author": "Hans Watzlik",
+    "path": "/authors/hans-watzlik/books/aus-wilder-wurzel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Wildfangs Brautzeit",
+    "author": "Angelica Harten",
+    "path": "/authors/angelica-harten/books/aus-wildfangs-brautzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Wildfangs Kinderjahren",
+    "author": "Angelica Harten",
+    "path": "/authors/angelica-harten/books/aus-wildfangs-kinderjahren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auszüge aus Adams Tagebuch",
+    "author": "Mark Twain",
+    "path": "/authors/mark-twain/books/auszuege-aus-adams-tagebuch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus zwei Jahrtausenden Deutscher Geschichte",
+    "author": "Leopold von Ranke",
+    "path": "/authors/leopold-von-ranke/books/aus-zwei-jahrtausenden-deutscher-geschichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Autobiographisches / Briefe",
+    "author": "Franziska zu Reventlow",
+    "path": "/authors/franziska-zu-reventlow/books/autobiographisches-briefe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Autobiographische Schriften",
+    "author": "Carl Spitteler",
+    "path": "/authors/carl-spitteler/books/autobiographische-schriften/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Autobiographisches und Theoretisches",
+    "author": "Ödön von Horváth",
+    "path": "/authors/oedoen-von-horvth/books/autobiographisches-und-theoretisches/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "A. v. Humboldt: Kosmos",
+    "author": "(Friedrich Wilhelm Heinrich) Alexander Freiherr von Humboldt",
+    "path": "/authors/friedrich-wilhelm-heinrich-alexander-freiherr-von-humboldt/books/a-v-humboldt-kosmos/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Axel",
+    "author": "Auguste de Villiers de L'Isle-Adam",
+    "path": "/authors/auguste-de-villiers-de-lisle-adam/books/axel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung - 3. Band",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-3-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung - 4. Band",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-4-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung. Bearbeitet von Carl Hartz",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-bearbeitet-von-carl-hartz/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung. Drittes Buch",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-drittes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung. Erstes Buch",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-erstes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auferstehung. Zweites Buch",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/auferstehung-zweites-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auff des Herrn Brockmans Hochzeit – 1",
+    "author": "Paul Fleming",
+    "path": "/authors/paul-fleming/books/auff-des-herrn-brockmans-hochzeit-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf fernen Meeren",
+    "author": "Pierre Loti",
+    "path": "/authors/pierre-loti/books/auf-fernen-meeren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf fremden Pfaden",
+    "author": "Karl May",
+    "path": "/authors/karl-may/books/auf-fremden-pfaden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Gottes Wegen",
+    "author": "Bjørnstjerne Bjørnson",
+    "path": "/authors/bjrnstjerne-bjrnson/books/auf-gottes-wegen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf großer Fahrt",
+    "author": "Eugenie Rosenberger",
+    "path": "/authors/eugenie-rosenberger/books/auf-grosser-fahrt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf halbem Wege",
+    "author": "Edouard Rod",
+    "path": "/authors/edouard-rod/books/auf-halbem-wege/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf heiteren Pfaden",
+    "author": "Heinrich Hoffmann",
+    "path": "/authors/heinrich-hoffmann/books/auf-heiteren-pfaden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf hoher See",
+    "author": "J. Walden",
+    "path": "/authors/j-walden/books/auf-hoher-see/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf hoher Warte",
+    "author": "Anny Wothe",
+    "path": "/authors/anny-wothe/books/auf-hoher-warte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Irrwegen",
+    "author": "Jonas Lie",
+    "path": "/authors/jonas-lie/books/auf-irrwegen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Kreuzfahrt durch die Südsee",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/auf-kreuzfahrt-durch-die-suedsee/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Kypros",
+    "author": "Marie Madeleine",
+    "path": "/authors/marie-madeleine-1/books/auf-kypros/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Leben und Tod",
+    "author": "Hermann Stehr",
+    "path": "/authors/hermann-stehr/books/auf-leben-und-tod/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Messers Schneide",
+    "author": "Else Franken",
+    "path": "/authors/else-franken/books/auf-messers-schneide/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Regierungs-Lande",
+    "author": "Otto Ruppius",
+    "path": "/authors/otto-ruppius/books/auf-regierungs-lande/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Rother Erde",
+    "author": "Fanny Lewald",
+    "path": "/authors/fanny-lewald/books/auf-rother-erde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze",
+    "author": "Adolf Loos",
+    "path": "/authors/adolf-loos/books/aufsaetze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze",
+    "author": "Hans Paasche",
+    "path": "/authors/hans-paasche/books/aufsaetze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze",
+    "author": "Hugo von Hofmannsthal",
+    "path": "/authors/hugo-von-hofmannsthal/books/aufsaetze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze, Aphorisman und Rezensionen",
+    "author": "Friedrich Schlegel",
+    "path": "/authors/friedrich-schlegel/books/aufsaetze-aphorisman-und-rezensionen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze gelehrten und gemeinnützigen Inhalts",
+    "author": "Georg Christoph Lichtenberg",
+    "path": "/authors/georg-christoph-lichtenberg/books/aufsaetze-gelehrten-und-gemeinnuetzigen-inhalts/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze und kleine Schriften",
+    "author": "Heinrich von Kleist",
+    "path": "/authors/heinrich-von-kleist/books/aufsaetze-und-kleine-schriften/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze und Reden 1899-1933",
+    "author": "Harry Kessler",
+    "path": "/authors/harry-kessler/books/aufsaetze-und-reden-1899-1933/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze und Vorreden aus dem Nachlaß",
+    "author": "Friedrich Wilhelm Nietzsche",
+    "path": "/authors/friedrich-wilhelm-nietzsche/books/aufsaetze-und-vorreden-aus-dem-nachlass/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufsätze zur Literatur, Kunst und Politik",
+    "author": "Gottfried Keller",
+    "path": "/authors/gottfried-keller/books/aufsaetze-zur-literatur-kunst-und-politik/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Schneeschuhen übers Gebirge",
+    "author": "Fritjof Nansen",
+    "path": "/authors/fritjof-nansen/books/auf-schneeschuhen-uebers-gebirge/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf Skipalón",
+    "author": "Jón Svensson",
+    "path": "/authors/jn-svensson/books/auf-skipaln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufstand in der Wüste",
+    "author": "Thomas Edward Lawrence",
+    "path": "/authors/thomas-edward-lawrence/books/aufstand-in-der-wueste/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufstieg der Begabten",
+    "author": "Max Barthel",
+    "path": "/authors/max-barthel/books/aufstieg-der-begabten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf weiter Fahrt. VI. Band",
+    "author": "Anthologien",
+    "path": "/authors/anthologien/books/auf-weiter-fahrt-vi-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufzeichnungen",
+    "author": "Eugen Gottlob Winkler",
+    "path": "/authors/eugen-gottlob-winkler/books/aufzeichnungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufzeichnungen aus Amerika",
+    "author": "Charles Dickens",
+    "path": "/authors/charles-dickens/books/aufzeichnungen-aus-amerika/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufzeichnungen aus einem toten Hause",
+    "author": "Fjodor Michailowitsch Dostojewski",
+    "path": "/authors/fjodor-michailowitsch-dostojewski/books/aufzeichnungen-aus-einem-toten-hause/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aufzeichnungen eines Jägers",
+    "author": "Ivan Sergejevich Turgenev",
+    "path": "/authors/ivan-sergejevich-turgenev/books/aufzeichnungen-eines-jaegers/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf zwei Planeten. Erstes Buch",
+    "author": "Kurd Laßwitz",
+    "path": "/authors/kurd-lasswitz/books/auf-zwei-planeten-erstes-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auf zwei Planeten. Zweites Buch",
+    "author": "Kurd Laßwitz",
+    "path": "/authors/kurd-lasswitz/books/auf-zwei-planeten-zweites-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Augenblicke in Griechenland",
+    "author": "Hugo von Hofmannsthal",
+    "path": "/authors/hugo-von-hofmannsthal/books/augenblicke-in-griechenland/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Augsburg",
+    "author": "Oskar Schürer",
+    "path": "/authors/oskar-schuerer/books/augsburg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Bebel: Die Frau und der Sozialismus",
+    "author": "August Bebel",
+    "path": "/authors/august-bebel/books/august-bebel-die-frau-und-der-sozialismus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Becker: Die Nonnensusel",
+    "author": "August Becker",
+    "path": "/authors/august-becker/books/august-becker-die-nonnensusel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Rodin: Die Kunst",
+    "author": "François-Auguste-René Rodin",
+    "path": "/authors/francois-auguste-rene-rodin/books/auguste-rodin-die-kunst/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Auf alten Wegen",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-auf-alten-wegen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Das hölzerne Schifflein",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-das-hoelzerne-schifflein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Das Mädchen Peter und der Fremde",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-das-maedchen-peter-und-der-fremde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Der Gaukler",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-der-gaukler/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Der Heß und sein Buch",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-der-hess-und-sein-buch/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Der Krug des Brenda",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-der-krug-des-brenda/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Der Mönch von Hirsau",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-der-moench-von-hirsau/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Der schwarze Doktor",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-der-schwarze-doktor/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Der stärkste Zauber",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-der-staerkste-zauber/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Die große Kraft der Eva Auerstein",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-die-grosse-kraft-der-eva-auerstein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Die Hexe von Steinbronn",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-die-hexe-von-steinbronn/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Die Mädchen vom Marienhof",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-die-maedchen-vom-marienhof/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Die Mühle im kalten Grund",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-die-muehle-im-kalten-grund/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Herbstlaub",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-herbstlaub/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Holunderduft",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-holunderduft/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Käuze",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-kaeuze/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Lehrzeit",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-lehrzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Supper: Muscheln",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-supper-muscheln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Auguste Suppper: Leut'",
+    "author": "Auguste (Luise) Supper geb. Schmitz",
+    "path": "/authors/auguste-luise-supper-geb-schmitz/books/auguste-suppper-leut/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Friedrich Ernst Langbein: Gedichte",
+    "author": "August Friedrich Ernst Langbein",
+    "path": "/authors/august-friedrich-ernst-langbein/books/august-friedrich-ernst-langbein-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Gottlob Eberhard: Hannchen und die Küchlein",
+    "author": "August Gottlob Eberhard",
+    "path": "/authors/august-gottlob-eberhard/books/august-gottlob-eberhard-hannchen-und-die-kuechlein/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Kopisch: Allerlei Geister",
+    "author": "August Kopisch",
+    "path": "/authors/august-kopisch/books/august-kopisch-allerlei-geister/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Kopisch: Der Träumer",
+    "author": "August Kopisch",
+    "path": "/authors/august-kopisch/books/august-kopisch-der-traeumer/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Kopisch: Ein Carnevalsfest auf Ischia",
+    "author": "August Kopisch",
+    "path": "/authors/august-kopisch/books/august-kopisch-ein-carnevalsfest-auf-ischia/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Kopisch: Gedichte",
+    "author": "August Kopisch",
+    "path": "/authors/august-kopisch/books/august-kopisch-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Neidhardt von Gneisenau: Briefe",
+    "author": "August Graf Neidhardt von Gneisenau",
+    "path": "/authors/august-graf-neidhardt-von-gneisenau/books/august-neidhardt-von-gneisenau-briefe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Rodin – Erster Teil",
+    "author": "Rainer Maria Rilke",
+    "path": "/authors/rainer-maria-rilke/books/august-rodin-erster-teil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Rodin - Zweiter Teil",
+    "author": "Rainer Maria Rilke",
+    "path": "/authors/rainer-maria-rilke/books/august-rodin-zweiter-teil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Burschen heraus!",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-burschen-heraus/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Das Hexenkind",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-das-hexenkind/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Der Archivar",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-der-archivar/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Der Faquin",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-der-faquin/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Die Fahrt nach der alten Urkunde",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-die-fahrt-nach-der-alten-urkunde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Hans Georg Portner",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-hans-georg-portner/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Herzkrank",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-herzkrank/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Hochpreisliche Dekrete",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-hochpreisliche-dekrete/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Kinder ihrer Zeit",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-kinder-ihrer-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Narro!",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-narro/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Sperl: Richiza",
+    "author": "August Sperl",
+    "path": "/authors/august-sperl/books/august-sperl-richiza/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Stramm: Gedichte",
+    "author": "August Stramm",
+    "path": "/authors/august-stramm/books/august-stramm-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Kotzebue: Der Wirrwarr, oder der Muthwillige",
+    "author": "August von Kotzebue",
+    "path": "/authors/august-von-kotzebue/books/august-von-kotzebue-der-wirrwarr-oder-der-muthwillige/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Kotzebue: Die deutschen Kleinstädter",
+    "author": "August von Kotzebue",
+    "path": "/authors/august-von-kotzebue/books/august-von-kotzebue-die-deutschen-kleinstaedter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Kotzebue: Die deutschen Kleinstädter",
+    "author": "August von Kotzebue",
+    "path": "/authors/august-von-kotzebue/books/august-von-kotzebue-die-deutschen-kleinstaedter-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Kotzebue: Menschenhaß und Reue",
+    "author": "August von Kotzebue",
+    "path": "/authors/august-von-kotzebue/books/august-von-kotzebue-menschenhass-und-reue/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Kotzebue: Pagenstreiche",
+    "author": "August von Kotzebue",
+    "path": "/authors/august-von-kotzebue/books/august-von-kotzebue-pagenstreiche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Kotzebue: Ueble Laune",
+    "author": "August von Kotzebue",
+    "path": "/authors/august-von-kotzebue/books/august-von-kotzebue-ueble-laune/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August von Platen: Gedichte",
+    "author": "August von Platen",
+    "path": "/authors/august-von-platen/books/august-von-platen-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "August Weltumsegler",
+    "author": "Knut Hamsun",
+    "path": "/authors/knut-hamsun/books/august-weltumsegler/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus aller Herren Länder",
+    "author": "Käthe Schirmacher",
+    "path": "/authors/kaethe-schirmacher/books/aus-aller-herren-laender/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus alten Tagen der Thüringer Heimat",
+    "author": "Adelheid Stier",
+    "path": "/authors/adelheid-stier/books/aus-alten-tagen-der-thueringer-heimat/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus alter Truhe",
+    "author": "Timm Kröger",
+    "path": "/authors/timm-kroeger/books/aus-alter-truhe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus alter und neuer Zeit",
+    "author": "Levin Schücking",
+    "path": "/authors/levin-schuecking/books/aus-alter-und-neuer-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Anhalt und Thüringen",
+    "author": "Karl Emil Franzos",
+    "path": "/authors/karl-emil-franzos/books/aus-anhalt-und-thueringen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Asklepios' Werkstatt",
+    "author": "Carl Ludwig Schleich",
+    "path": "/authors/carl-ludwig-schleich/books/aus-asklepios-werkstatt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Briefen – Werken – Tagebüchern",
+    "author": "(Johann Jakob) Wilhelm Heinse",
+    "path": "/authors/johann-jakob-wilhelm-heinse/books/aus-briefen-werken-tagebuechern/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dänischer Zeit",
+    "author": "Charlotte Niese",
+    "path": "/authors/charlotte-niese/books/aus-daenischer-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Baltenlande",
+    "author": "Hanny Brentano",
+    "path": "/authors/hanny-brentano/books/aus-dem-baltenlande/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Bilderbuche meines Lebens",
+    "author": "Franz Keim",
+    "path": "/authors/franz-keim/books/aus-dem-bilderbuche-meines-lebens/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Böhmerwalde",
+    "author": "Josef Rank",
+    "path": "/authors/josef-rank/books/aus-dem-boehmerwalde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Diwan des Hafis",
+    "author": "Hafis",
+    "path": "/authors/hafis/books/aus-dem-diwan-des-hafis/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Frauenleben. Erster Band",
+    "author": "Julie Pfannenschmidt-Burow",
+    "path": "/authors/julie-pfannenschmidt-burow/books/aus-dem-frauenleben-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Frauenleben. Zweiter Band",
+    "author": "Julie Pfannenschmidt-Burow",
+    "path": "/authors/julie-pfannenschmidt-burow/books/aus-dem-frauenleben-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Gebiete der Seelenkunde",
+    "author": "Eduard Mörike",
+    "path": "/authors/eduard-moerike/books/aus-dem-gebiete-der-seelenkunde/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Geschlecht der Byge. Erster Band",
+    "author": "Laurids Bruun",
+    "path": "/authors/laurids-bruun/books/aus-dem-geschlecht-der-byge-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Geschlecht der Byge. Zweiter Band",
+    "author": "Laurids Bruun",
+    "path": "/authors/laurids-bruun/books/aus-dem-geschlecht-der-byge-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Heiligtum der Schönheit",
+    "author": "Peter Hille",
+    "path": "/authors/peter-hille/books/aus-dem-heiligtum-der-schoenheit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Jahrhundert der Revolution",
+    "author": "Karl Hillebrand",
+    "path": "/authors/karl-hillebrand/books/aus-dem-jahrhundert-der-revolution/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Land der Ostseeritter",
+    "author": "Elisabeth von Heyking",
+    "path": "/authors/elisabeth-von-heyking/books/aus-dem-land-der-ostseeritter/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben",
+    "author": "Johanna Spyri geb. Heusser",
+    "path": "/authors/johanna-spyri-geb-heusser/books/aus-dem-leben/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben einer Frau",
+    "author": "Luise Aston",
+    "path": "/authors/luise-aston/books/aus-dem-leben-einer-frau/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben einer Waise",
+    "author": "Helene Hübener",
+    "path": "/authors/helene-huebener/books/aus-dem-leben-einer-waise/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben eines Geringen",
+    "author": "Ulrich Hegner",
+    "path": "/authors/ulrich-hegner/books/aus-dem-leben-eines-geringen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben eines Glücklichen",
+    "author": "Heinrich Hansjakob",
+    "path": "/authors/heinrich-hansjakob/books/aus-dem-leben-eines-gluecklichen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben eines Unglücklichen",
+    "author": "Heinrich Hansjakob",
+    "path": "/authors/heinrich-hansjakob/books/aus-dem-leben-eines-ungluecklichen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben eines Vielgeprüften",
+    "author": "Heinrich Hansjakob",
+    "path": "/authors/heinrich-hansjakob/books/aus-dem-leben-eines-vielgeprueften/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben meiner alten Freundin",
+    "author": "Berta Behrens",
+    "path": "/authors/berta-behrens/books/aus-dem-leben-meiner-alten-freundin/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Leben und den Träumen eines Weibes",
+    "author": "Else Galen-Gube",
+    "path": "/authors/else-galen-gube/books/aus-dem-leben-und-den-traeumen-eines-weibes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Märchenbuch der Wahrheit",
+    "author": "Fritz Mauthner",
+    "path": "/authors/fritz-mauthner/books/aus-dem-maerchenbuch-der-wahrheit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem nahen Osten",
+    "author": "A. S. Rabinowicz",
+    "path": "/authors/a-s-rabinowicz/books/aus-dem-nahen-osten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Nirgends ins Nichts",
+    "author": "Sherwood Anderson",
+    "path": "/authors/sherwood-anderson/books/aus-dem-nirgends-ins-nichts/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Pendnameh Attars",
+    "author": "Farid-ed-Din Attar",
+    "path": "/authors/farid-ed-din-attar/books/aus-dem-pendnameh-attars/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Schatzberg",
+    "author": "Anton Altrichter",
+    "path": "/authors/anton-altrichter/books/aus-dem-schatzberg/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Siebenjährigen Kriege",
+    "author": "Johann Wilhelm von Archenholz",
+    "path": "/authors/johann-wilhelm-von-archenholz/books/aus-dem-siebenjaehrigen-kriege/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Staat Friedrichs des Großen / Die Erhebung",
+    "author": "Gustav Freytag",
+    "path": "/authors/gustav-freytag/books/aus-dem-staat-friedrichs-des-grossen-die-erhebung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Strome der Gegenwart",
+    "author": "Luise Reinhardt",
+    "path": "/authors/luise-reinhardt/books/aus-dem-strome-der-gegenwart/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Sturmgesang des Lebens",
+    "author": "Franz Keim",
+    "path": "/authors/franz-keim/books/aus-dem-sturmgesang-des-lebens/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Szenar zum »Demetrius«",
+    "author": "Friedrich Schiller",
+    "path": "/authors/friedrich-schiller/books/aus-dem-szenar-zum-demetrius/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Tagebuche eines wandernden Schneidergesellen und andere Humoresken",
+    "author": "Franz Freiherr von Gaudy",
+    "path": "/authors/franz-freiherr-von-gaudy/books/aus-dem-tagebuche-eines-wandernden-schneidergesellen-und-andere-humoresken/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Tagebuch eines Hundes",
+    "author": "(Leopold Hermann) Oskar Panizza",
+    "path": "/authors/leopold-hermann-oskar-panizza/books/aus-dem-tagebuch-eines-hundes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus dem Wanderbuche eines verabschiedeten Lanzknechtes",
+    "author": "Fürst Friedrich zu Schwarzenberg",
+    "path": "/authors/fuerst-friedrich-zu-schwarzenberg/books/aus-dem-wanderbuche-eines-verabschiedeten-lanzknechtes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Denkwürdigkeiten des Herzogs von Saint-Simon",
+    "author": "Louis de Rouvroy, duc de Saint-Simon",
+    "path": "/authors/louis-de-rouvroy-duc-de-saint-simon/books/aus-den-denkwuerdigkeiten-des-herzogs-von-saint-simon/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Flegeljahren in die Mannesjahre",
+    "author": "Josef Praxmarer",
+    "path": "/authors/josef-praxmarer/books/aus-den-flegeljahren-in-die-mannesjahre/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Ghaselen des Mewlana Dschelaleddin Rumi",
+    "author": "Friedrich Rückert",
+    "path": "/authors/friedrich-rueckert/books/aus-den-ghaselen-des-mewlana-dschelaleddin-rumi/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den »Jugenderinnerungen«",
+    "author": "Hermann Kurz",
+    "path": "/authors/hermann-kurz/books/aus-den-jugenderinnerungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Kleineren Schriften von Jacob Grimm",
+    "author": "Jakob Grimm",
+    "path": "/authors/jakob-grimm/books/aus-den-kleineren-schriften-von-jacob-grimm/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Memoiren des Herren von Schnabelewopski",
+    "author": "Heinrich Heine",
+    "path": "/authors/heinrich-heine/books/aus-den-memoiren-des-herren-von-schnabelewopski/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Memoiren einer Berliner Range",
+    "author": "Margarete Michaelson",
+    "path": "/authors/margarete-michaelson/books/aus-den-memoiren-einer-berliner-range/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Notizen eines Vagabunden",
+    "author": "Waldemar Bonsels",
+    "path": "/authors/waldemar-bonsels/books/aus-den-notizen-eines-vagabunden/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Odi Barbare",
+    "author": "Giosuè Carducci",
+    "path": "/authors/giosue-carducci/books/aus-den-odi-barbare/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Papieren eines Wanderkopfes",
+    "author": "Max Jungnickel",
+    "path": "/authors/max-jungnickel/books/aus-den-papieren-eines-wanderkopfes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Politischen Testamenten",
+    "author": "Friedrich II. von Preußen",
+    "path": "/authors/friedrich-ii-von-preussen/books/aus-den-politischen-testamenten/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Saiten einer Baßgeige",
+    "author": "Salvatore Farina",
+    "path": "/authors/salvatore-farina/books/aus-den-saiten-einer-bassgeige/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Tagebüchern",
+    "author": "Georg Heym",
+    "path": "/authors/georg-heym/books/aus-den-tagebuechern/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Tagen der großen Kaiserin",
+    "author": "Levin Schücking",
+    "path": "/authors/levin-schuecking/books/aus-den-tagen-der-grossen-kaiserin/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Tagen der Königin Luise",
+    "author": "Agnes Breitzmann",
+    "path": "/authors/agnes-breitzmann/books/aus-den-tagen-der-koenigin-luise/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Thierzeichnungen",
+    "author": "Johann Rudolf Meyer",
+    "path": "/authors/johann-rudolf-meyer/books/aus-den-thierzeichnungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Vogesen",
+    "author": "Karl Emil Franzos",
+    "path": "/authors/karl-emil-franzos/books/aus-den-vogesen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus den Vorbergen",
+    "author": "Paul Heyse",
+    "path": "/authors/paul-heyse/books/aus-den-vorbergen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Abhandlung über »alte hoch- und niederdeutsche Volkslieder«",
+    "author": "Ludwig Uhland",
+    "path": "/authors/ludwig-uhland/books/aus-der-abhandlung-ueber-alte-hoch-und-niederdeutsche-volkslieder/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der bösen alten Zeit",
+    "author": "Karl Heinrich von Lang",
+    "path": "/authors/karl-heinrich-von-lang/books/aus-der-boesen-alten-zeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Chronik eines geistlichen Herrn",
+    "author": "Emil Wilhelm Frommel",
+    "path": "/authors/emil-wilhelm-frommel/books/aus-der-chronik-eines-geistlichen-herrn/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Ewigen Stadt",
+    "author": "Hans Grasberger",
+    "path": "/authors/hans-grasberger/books/aus-der-ewigen-stadt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Franzosenzeit",
+    "author": "(Heinrich Ludwig Christian) Fritz Reuter",
+    "path": "/authors/heinrich-ludwig-christian-fritz-reuter/books/aus-der-franzosenzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Franzosenzeit",
+    "author": "(Heinrich Ludwig Christian) Fritz Reuter",
+    "path": "/authors/heinrich-ludwig-christian-fritz-reuter/books/aus-der-franzosenzeit-2/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Franzosenzeit",
+    "author": "Levin Schücking",
+    "path": "/authors/levin-schuecking/books/aus-der-franzosenzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der großen Ebene",
+    "author": "Karl Emil Franzos",
+    "path": "/authors/karl-emil-franzos/books/aus-der-grossen-ebene/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Jugendzeit",
+    "author": "Ivan Sergejevich Turgenev",
+    "path": "/authors/ivan-sergejevich-turgenev/books/aus-der-jugendzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Jugendzeit",
+    "author": "Rudolf Baumbach",
+    "path": "/authors/rudolf-baumbach/books/aus-der-jugendzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Junkerwelt",
+    "author": "Richard Georg Spiller von Hauenschild",
+    "path": "/authors/richard-georg-spiller-von-hauenschild/books/aus-der-junkerwelt/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Knabenzeit",
+    "author": "Karl Gutzkow",
+    "path": "/authors/karl-gutzkow/books/aus-der-knabenzeit/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Landschaft von Hinterwinkel",
+    "author": "Benno Rüttenauer",
+    "path": "/authors/benno-ruettenauer/books/aus-der-landschaft-von-hinterwinkel/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Rumpelkammer der Weltgeschichte",
+    "author": "Eufemia von Adlersfeld-Ballestrem",
+    "path": "/authors/eufemia-von-adlersfeld-ballestrem/books/aus-der-rumpelkammer-der-weltgeschichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Tatra",
+    "author": "Kazimierz Przerwa-Tetmajer",
+    "path": "/authors/kazimierz-przerwa-tetmajer/books/aus-der-tatra/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Tiefe",
+    "author": "Charles Kingsley",
+    "path": "/authors/charles-kingsley/books/aus-der-tiefe/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Triumphgasse",
+    "author": "Ricarda Huch",
+    "path": "/authors/ricarda-huch/books/aus-der-triumphgasse/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Werkstatt",
+    "author": "Carl Spitteler",
+    "path": "/authors/carl-spitteler/books/aus-der-werkstatt-1/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Werkstatt. Dichtung",
+    "author": "Carl Spitteler",
+    "path": "/authors/carl-spitteler/books/aus-der-werkstatt-dichtung/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus der Zeit der Entdeckung Amerikas",
+    "author": "Carl Falkenhorst",
+    "path": "/authors/carl-falkenhorst/books/aus-der-zeit-der-entdeckung-amerikas/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus des Meeres Schaum",
+    "author": "Salvatore Farina",
+    "path": "/authors/salvatore-farina/books/aus-des-meeres-schaum/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Dorf und Stadt. Erster Theil",
+    "author": "Josef Rank",
+    "path": "/authors/josef-rank/books/aus-dorf-und-stadt-erster-theil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Dorf und Stadt. Zweiter Theil",
+    "author": "Josef Rank",
+    "path": "/authors/josef-rank/books/aus-dorf-und-stadt-zweiter-theil/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus einer Familie",
+    "author": "Edmund Hoefer",
+    "path": "/authors/edmund-hoefer/books/aus-einer-familie/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus einer Reise in die Schweiz über Frankfurt, Heidelberg, Stuttgart und Tübingen im Jahre 1797",
+    "author": "Johann Wolfgang von Goethe",
+    "path": "/authors/johann-wolfgang-von-goethe/books/aus-einer-reise-in-die-schweiz-ueber-frankfurt-heidelberg-stuttgart-und-tuebingen-im-jahre-1797/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Familienpapieren",
+    "author": "Hermine Olten",
+    "path": "/authors/hermine-olten/books/aus-familienpapieren/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausflüge ins Kriminalistische",
+    "author": "Paul Lindau",
+    "path": "/authors/paul-lindau/books/ausfluege-ins-kriminalistische/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Aus Forst und Flur. Vierzig Tiernovellen",
+    "author": "Hermann Löns",
+    "path": "/authors/hermann-loens/books/aus-forst-und-flur-vierzig-tiernovellen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausführliche Erklärung der Hogarthischen Kupferstiche",
+    "author": "Georg Christoph Lichtenberg",
+    "path": "/authors/georg-christoph-lichtenberg/books/ausfuehrliche-erklaerung-der-hogarthischen-kupferstiche/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausführliche Erzählung wie Ernst Haberfeld aus einem Bauer ein Freiherr geworden ist",
+    "author": "Christian Gotthilf Salzmann",
+    "path": "/authors/christian-gotthilf-salzmann/books/ausfuehrliche-erzaehlung-wie-ernst-haberfeld-aus-einem-bauer-ein-freiherr-geworden-ist/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgeburten des Menschenwahns im Spiegel der Hexenprozesse und der Autodafés",
+    "author": "Bruno Emil König",
+    "path": "/authors/bruno-emil-koenig/books/ausgeburten-des-menschenwahns-im-spiegel-der-hexenprozesse-und-der-autodafes/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Dichtungen",
+    "author": "Christian Friedrich Scherenberg",
+    "path": "/authors/christian-friedrich-scherenberg/books/ausgewaehlte-dichtungen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Erzählungen für die Jugend",
+    "author": "Lew Tolstoi",
+    "path": "/authors/lew-tolstoi/books/ausgewaehlte-erzaehlungen-fuer-die-jugend/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Fabeln",
+    "author": "Gotthold Ephraim Lessing",
+    "path": "/authors/gotthold-ephraim-lessing/books/ausgewaehlte-fabeln/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Gedichte",
+    "author": "Adam Gottlob Oehlenschläger",
+    "path": "/authors/adam-gottlob-oehlenschlaeger/books/ausgewaehlte-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Gedichte",
+    "author": "Hermann von Lingg",
+    "path": "/authors/hermann-von-lingg/books/ausgewaehlte-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Gedichte",
+    "author": "Hoffmann von Fallersleben",
+    "path": "/authors/hoffmann-von-fallersleben/books/ausgewaehlte-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Gedichte",
+    "author": "Paul Verlaine",
+    "path": "/authors/paul-verlaine/books/ausgewaehlte-gedichte/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Märchen",
+    "author": "Hans Christian Andersen",
+    "path": "/authors/hans-christian-andersen/books/ausgewaehlte-maerchen/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Novellen. Erster Band",
+    "author": "Louise von François",
+    "path": "/authors/louise-von-francois/books/ausgewaehlte-novellen-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Novellen. Erster Band",
+    "author": "Steen Steensen Blicher",
+    "path": "/authors/steen-steensen-blicher/books/ausgewaehlte-novellen-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Novellen. Zweiter Band",
+    "author": "Steen Steensen Blicher",
+    "path": "/authors/steen-steensen-blicher/books/ausgewaehlte-novellen-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Schriften. Erster Band",
+    "author": "Heinrich von Treitschke",
+    "path": "/authors/heinrich-von-treitschke/books/ausgewaehlte-schriften-erster-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Schriften. Zweiter Band",
+    "author": "Heinrich von Treitschke",
+    "path": "/authors/heinrich-von-treitschke/books/ausgewaehlte-schriften-zweiter-band/",
+    "genre": "Literatur"
+  },
+  {
+    "title": "Ausgewählte Volkserzählungen. Erster Band",
+    "author": "Adolf Kolping",
+    "path": "/authors/adolf-kolping/books/ausgewaehlte-volkserzaehlungen-erster-band/",
+    "genre": "Literatur"
+  }
+]

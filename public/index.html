@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#183d36">
+<title>Lesestimme · Die Hörbibliothek</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/epub.js" defer></script>
+<script src="/audio-cache.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="brand" href="/" aria-label="Lesestimme Startseite">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M5 11c6-2 11 0 15 4 4-4 9-6 15-4v18c-6-2-11 0-15 4-4-4-9-6-15-4z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M20 15v18M9 16c3 0 5 1 8 3m-8 2c3 0 5 1 8 3m6-5c3-2 5-3 8-3m-8 8c3-2 5-3 8-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <span>Lesestimme</span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <button class="nav-link active" id="nav-library">Bibliothek</button>
+      <button class="nav-link" id="nav-saved">Meine Hörliste</button>
+    </nav>
+    <form method="post" action="/logout" class="logout-form"><button class="secondary" type="submit">Abmelden</button></form>
+    <button class="icon-button settings-button" id="settings" aria-label="Einstellungen" title="Einstellungen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/><path d="m9.5 3-.6 2.4-2 .9-2.2-.8-2 3.5 1.8 1.7v2.6l-1.8 1.7 2 3.5 2.3-.8 2 .9.5 2.4h4.1l.6-2.4 2-.9 2.2.8 2-3.5-1.8-1.7v-2.6l1.8-1.7-2-3.5-2.3.8-2-.9L13.6 3z" stroke-linejoin="round"/></svg></button>
+  </div>
+</header>
+<main class="shell">
+  <section class="library" aria-labelledby="section-title">
+    <div class="section-head">
+      <div><div class="eyebrow section-label"><span class="label-line"></span> ENTDECKEN</div><h2 id="section-title">Die Bibliothek</h2></div>
+      <div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Titel oder Autor suchen …" aria-label="Titel oder Autor suchen"></div>
+    </div>
+    <div class="filter-row"><div class="chips" id="filters" aria-label="Werke filtern"></div><span class="result-count" id="count"></span></div>
+    <div class="notice" id="catalog-notice" hidden></div>
+    <div class="book-grid" id="grid"></div>
+    <div class="more-wrap"><button class="secondary" id="more" hidden>Weitere Werke anzeigen</button></div>
+    <p class="source-note">Buchtexte aus <a href="https://projekt-gutenberg.org/bibliothek/" target="_blank" rel="noreferrer">Projekt Gutenberg</a> · Sprachausgabe mit ElevenLabs</p>
+  </section>
+</main>
+<footer class="player" aria-label="Audioplayer" hidden>
+ <div class="player-inner">
+   <div class="now-book"><div class="mini-cover" id="mini-cover"></div><div class="now-text"><span class="eyebrow player-label">AKTUELL AUSGEWÄHLT</span><strong id="now-title">Die Verwandlung</strong><span id="now-author">Franz Kafka</span></div></div>
+   <div class="transport"><button class="icon-button skip" id="prev" title="Vorheriger Abschnitt" aria-label="Vorheriger Abschnitt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zm12 0v14L9 12z"/></svg></button><button id="play" class="play-main" aria-label="Vorlesen"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m8 5 12 7-12 7z"/></svg></button><button class="icon-button skip" id="next" title="Nächster Abschnitt" aria-label="Nächster Abschnitt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM6 5l9 7-9 7z"/></svg></button></div>
+   <div class="progress"><div class="progress-info"><span id="progress-label">Bereit zum Vorlesen</span><span id="progress-value">0 %</span></div><input id="progress" type="range" min="0" max="100" value="0" aria-label="Lesefortschritt"></div>
+   <button class="icon-button player-settings" id="player-settings" title="Stimme einstellen" aria-label="Stimme einstellen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 10v4m4-8v12m4-15v18m4-15v12m4-8v4" stroke-linecap="round"/></svg></button>
+ </div>
+</footer>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
