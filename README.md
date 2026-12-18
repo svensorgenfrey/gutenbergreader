@@ -8,7 +8,7 @@ Eine passwortgeschützte Hörbibliothek für projekt-gutenberg.org.
 
 - Globale Suche nach Titeln und Autoren
 - Vorlesen mit Google Chirp 3 HD (Enceladus, Deutsch) und EPUB-Download
-- Einstellbares Wiedergabetempo von 0,7× bis 1,3×, lokal im Browser gespeichert
+- Einstellbares Wiedergabetempo von 0,7× bis 1,3×, standardmäßig 0,9× und lokal im Browser gespeichert
 - Hörliste und Wiedergabeposition in IndexedDB
 - Lokaler Audiocache zur Vermeidung wiederholter API-Kosten
 - Passwortschutz für Seiten und API-Routen

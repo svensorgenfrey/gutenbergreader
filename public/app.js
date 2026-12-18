@@ -76,8 +76,8 @@ let audio=new Audio(), playing=false, loading=false, generation=0, catalogStatus
 const voice='de-DE-Chirp3-HD-Enceladus';
 const speedOptions=[0.7,0.8,0.9,1,1.1,1.2,1.3];
 function readPlaybackSpeed(){
- try{const speed=Number(localStorage.getItem('ls-playback-speed'));return speedOptions.includes(speed)?speed:1;}
- catch{return 1;}
+ try{const speed=Number(localStorage.getItem('ls-playback-speed'));return speedOptions.includes(speed)?speed:0.9;}
+ catch{return 0.9;}
 }
 function applyPlaybackSpeed(speed){
  if(!speedOptions.includes(speed))return;
