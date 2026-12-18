@@ -42,3 +42,7 @@ Der Worker liest beide Werte ausschließlich aus seiner Laufzeitumgebung. Fehlt 
 ## Geheimnisse
 
 `.gitignore` schließt `.env`, `.env.*`, `.dev.vars`, Schlüsseldateien und lokale Secret-Verzeichnisse aus. Echte Werte ausschließlich in der Sites-Secret-Verwaltung hinterlegen. Bereits früher eingecheckte Geheimnisse müssen separat aus der Git-Historie entfernt und rotiert werden.
+
+## Lizenz
+
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
