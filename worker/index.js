@@ -108,11 +108,11 @@ function redirectTo(path,cookie){
 }
 function loginPage(error='',status=200){
  const message=error?'<p role="alert">'+error+'</p>':'';
- return new Response(`<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anmelden · Lesestimme</title>
+ return new Response(`<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anmelden · Lesestimme</title><link rel="icon" type="image/svg+xml" href="/favicon.svg">
  <style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f7f5ef;color:#203b34;font:16px system-ui,sans-serif;padding:20px}main{width:min(410px,100%);background:#fffefa;border:1px solid #deded2;border-radius:20px;padding:32px;box-shadow:0 12px 40px #203b3410}h1{font:400 36px Georgia,serif;margin:8px 0 12px}small{font-weight:700;letter-spacing:2px;color:#52705e}p{line-height:1.5;color:#66736b}label{display:block;font-weight:600;margin:22px 0 8px}input,button{width:100%;border-radius:10px;padding:12px;font:inherit}input{border:1px solid #cbd2c6;background:white;color:#203b34}button{border:0;background:#204d40;color:white;font-weight:650;margin-top:16px;cursor:pointer}p[role=alert]{color:#a0392b}</style></head>
  <body><main><small>LESESTIMME</small><h1>Passwort eingeben</h1><p>Diese Hörbibliothek ist passwortgeschützt.</p>${message}
  <form method="post" action="/login"><label for="password">Passwort</label><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="256" autofocus><button type="submit">Anmelden</button></form></main></body></html>`,{
- status,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",'X-Content-Type-Options':'nosniff'}});
+ status,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Content-Security-Policy':"default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",'X-Content-Type-Options':'nosniff'}});
 }
 async function passwordGate(request,env,u){
  const password=env?.LESSTIMME_PASSWORD;
@@ -150,6 +150,9 @@ export default {
  async fetch(request,env){
   const u=new URL(request.url);
   try{
+   if(u.pathname==='/favicon.svg'&&request.method==='GET'&&ASSETS['/favicon.svg']){
+    return new Response(ASSETS['/favicon.svg'].content,{headers:{'Content-Type':'image/svg+xml','Cache-Control':'public, max-age=86400','X-Content-Type-Options':'nosniff'}});
+   }
    const gate=await passwordGate(request,env,u);if(gate)return gate;
    if(u.pathname==='/api/search'&&request.method==='GET')return json(await search((u.searchParams.get('q')||'').trim()));
    if(u.pathname==='/api/author'&&request.method==='GET'){
