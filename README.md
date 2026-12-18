@@ -2,6 +2,8 @@
 
 Eine passwortgeschützte Hörbibliothek für projekt-gutenberg.org.
 
+![Screenshot von Gutenberg Reader](docs/gutenberg-reader_screenshot.png)
+
 ## Funktionen
 
 - Globale Suche nach Titeln und Autoren
