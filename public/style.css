@@ -20,3 +20,7 @@
 .logout-form{margin:0}.logout-form .secondary{padding:9px 12px;font-size:13px}
 @media(max-width:600px){.top-inner{gap:7px}.logout-form .secondary{padding:7px 5px;font-size:11px}.top-inner nav{gap:7px}.brand{font-size:20px}.brand-mark{width:28px;height:28px}}
 #audio-cache-status:not(:empty){font-size:13px;color:var(--muted);margin-top:8px}
+
+.speed-control{display:flex;align-items:center;gap:6px;flex:none;color:var(--muted);font-size:12px}
+.speed-control select{font:600 14px var(--sans);color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:8px;padding:7px 5px;cursor:pointer}
+@media(max-width:600px){.speed-control span{display:none}.speed-control select{padding:5px 3px;font-size:12px}}

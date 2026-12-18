@@ -74,6 +74,25 @@ let searchResults=null, searchState='idle', searchTimer, searchAbort;
 let mode='library', filter='Alle Werke', query='', limit=12, selected=books[0], detailData=null, chunkIndex=0, chunks=[], chapter=1;
 let audio=new Audio(), playing=false, loading=false, generation=0, catalogStatus='loading';
 const voice='de-DE-Chirp3-HD-Enceladus';
+const speedOptions=[0.7,0.8,0.9,1,1.1,1.2,1.3];
+function readPlaybackSpeed(){
+ try{const speed=Number(localStorage.getItem('ls-playback-speed'));return speedOptions.includes(speed)?speed:1;}
+ catch{return 1;}
+}
+function applyPlaybackSpeed(speed){
+ if(!speedOptions.includes(speed))return;
+ audio.defaultPlaybackRate=speed;
+ audio.playbackRate=speed;
+ audio.preservesPitch=true;
+ if('webkitPreservesPitch' in audio)audio.webkitPreservesPitch=true;
+ try{localStorage.setItem('ls-playback-speed',String(speed));}catch{}
+}
+const speedControl=$('playback-speed');
+const initialSpeed=readPlaybackSpeed();
+speedControl.value=String(initialSpeed);
+applyPlaybackSpeed(initialSpeed);
+speedControl.onchange=()=>applyPlaybackSpeed(Number(speedControl.value));
+
 let databasePromise;
 function openKeyDatabase(){
  if(!databasePromise)databasePromise=new Promise((resolve,reject)=>{
@@ -260,6 +279,7 @@ async function startPlayback(){
   if(token!==generation)return;
   if(audio.src.startsWith('blob:'))URL.revokeObjectURL(audio.src);
   audio.src=URL.createObjectURL(blob);
+  audio.playbackRate=audio.defaultPlaybackRate;
   const seconds=resume?.chapter===chapter&&resume?.index===chunkIndex?resume.seconds||0:0;
   if(seconds>0)audio.currentTime=seconds;
   await audio.play();playing=true;loading=false;

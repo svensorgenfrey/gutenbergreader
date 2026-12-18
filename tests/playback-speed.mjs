@@ -1,0 +1,13 @@
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const source=readFileSync('public/app.js','utf8');
+const code=source.slice(source.indexOf('const speedOptions='),source.indexOf('let databasePromise;'));
+const values=new Map([['ls-playback-speed','0.9']]);
+const audio={},control={};
+const ctx=vm.createContext({audio,$:()=>control,localStorage:{getItem:k=>values.get(k),setItem:(k,v)=>values.set(k,v)}});
+vm.runInContext(code,ctx);
+assert.equal(audio.playbackRate,0.9);assert.equal(audio.preservesPitch,true);assert.equal(control.value,'0.9');
+control.value='0.8';control.onchange();assert.equal(audio.playbackRate,0.8);assert.equal(values.get('ls-playback-speed'),'0.8');
+control.value='9';control.onchange();assert.equal(audio.playbackRate,0.8);
+console.log('Wiedergabetempo bestanden');
